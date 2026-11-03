@@ -3,8 +3,8 @@
   "short_name": "Port Side",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#07131f",
-  "theme_color": "#07131f",
+  "background_color": "#dce6de",
+  "theme_color": "#214c36",
   "icons": [
     {
       "src": "logo.png",

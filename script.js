@@ -39,30 +39,30 @@ const content = {
     { time: "10:15", titleKey: "morningGym", locationKey: "stage", descriptionKey: "morningGymDesc", benefitsKey: "morningGymBenefits", musclesKey: "morningGymMuscles", jointsKey: "morningGymJoints", mindKey: "morningGymMind", image: "activity-morning-gym.jpg" },
     { time: "10:15", titleKey: "boccia", locationKey: "beach", descriptionKey: "bocciaDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia.jpg" },
     { time: "11:00", titleKey: "darts", locationKey: "stage", descriptionKey: "dartsDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts.jpg" },
-    { time: "11:15", titleKey: "seaGym", locationKey: "sea", descriptionKey: "seaGymDesc", benefitsKey: "seaGymBenefits", musclesKey: "seaGymMuscles", jointsKey: "seaGymJoints", mindKey: "seaGymMind", image: "activity-sea-gym.jpg" },
-    { time: "14:30", titleKey: "waterGym", locationKey: "pool", descriptionKey: "waterGymDesc", benefitsKey: "waterGymBenefits", musclesKey: "waterGymMuscles", jointsKey: "waterGymJoints", mindKey: "waterGymMind", image: "activity-water-gym.jpg" },
+
+    { time: "14:30", titleKey: "waterGym", locationKey: "indoorPool", descriptionKey: "waterGymDesc", benefitsKey: "waterGymBenefits", musclesKey: "waterGymMuscles", jointsKey: "waterGymJoints", mindKey: "waterGymMind", image: "activity-water-gym.jpg" },
     { time: "15:00", titleKey: "boccia", locationKey: "beach", descriptionKey: "bocciaAfternoonDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia.jpg" },
-    { time: "15:30", titleKey: "waterPolo", locationKey: "pool", descriptionKey: "waterPoloDesc", benefitsKey: "waterPoloBenefits", musclesKey: "waterPoloMuscles", jointsKey: "waterPoloJoints", mindKey: "waterPoloMind", image: "activity-water-polo.jpg" },
+
     { time: "16:00", titleKey: "darts", locationKey: "stage", descriptionKey: "dartsAfternoonDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts.jpg" }
   ],
   showWeeks: [
     [
-      { dayKey: "monday", title: "Face of Africa", descriptionKey: "faceOfAfricaDesc", poster: "show-week1-face-africa.jpg" },
-      { dayKey: "tuesday", title: "Bonnles", descriptionKey: "bonnlesDesc", poster: "show-week1-bonnles.jpg" },
-      { dayKey: "wednesday", title: "Raza Urbana", descriptionKey: "razaUrbanaDesc", poster: "show-week1-raza-urbana.jpg" },
-      { dayKey: "thursday", title: "Bingo", descriptionKey: "bingoDesc", poster: "show-week1-bingo.png" },
-      { dayKey: "friday", title: "Diva Nova", descriptionKey: "divaNovaDesc", poster: "show-week1-diva-nova.jpg" },
-      { dayKey: "saturday", title: "Mexico Show", descriptionKey: "mexicoShowDesc", poster: "show-week1-mexico.jpg" },
-      { dayKey: "sunday", titleKey: "liveMusicTitle", descriptionKey: "liveMusicDesc", poster: "show-sunday-live-music.jpg" }
+      { dayKey: "monday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "tuesday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "wednesday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "thursday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "friday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "saturday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "sunday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" }
     ],
     [
-      { dayKey: "monday", title: "Tropicana Show", descriptionKey: "tropicanaShowDesc", poster: "show-week2-tropicana.jpg" },
-      { dayKey: "tuesday", title: "Dark Side", descriptionKey: "darkSideDesc", poster: "show-week2-dark-side.jpg" },
-      { dayKey: "wednesday", title: "Michael Jackson", descriptionKey: "michaelJacksonDesc", poster: "show-week2-michael-jackson.jpg" },
-      { dayKey: "thursday", title: "Bingo", descriptionKey: "bingoDesc", poster: "show-week2-bingo.png" },
-      { dayKey: "friday", title: "SHOW TIME", description: "", poster: "show-week2-friday-show-time.jpg" },
-      { dayKey: "saturday", title: "Echoes of Mongolia", descriptionKey: "echoesMongoliaDesc", poster: "show-week2-echoes-mongolia.jpg" },
-      { dayKey: "sunday", titleKey: "liveMusicTitle", descriptionKey: "liveMusicDesc", poster: "show-sunday-live-music.jpg" }
+      { dayKey: "monday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "tuesday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "wednesday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "thursday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "friday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "saturday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" },
+      { dayKey: "sunday", title: "SHOW TIME", description: "", poster: "show-christmas-show-time-v2.jpg", time: "21:15", locationKey: "lobby" }
     ]
   ]
 };
@@ -136,53 +136,7 @@ const wellnessLabels = {
 
 const SHOW_TIME = "21:15";
 const SHOW_CYCLE_START_UTC = Date.UTC(2026, 6, 13);
-const SPECIAL_SHOW_OVERRIDES = Object.freeze([
-  {
-    visibleFrom: "2026-09-19",
-    eventDate: "2026-10-02",
-    weekIndex: 1,
-    dayIndex: 4,
-    show: {
-      dayKey: "friday",
-      titleKey: "oktoberfestTitle",
-      descriptionKey: "oktoberfestDesc",
-      poster: "event-oktoberfest-2026.jpg",
-      dateKey: "oktoberfestDates",
-      timeKey: "evening",
-      locationKey: "poolArea"
-    }
-  },
-  {
-    visibleFrom: "2026-10-10",
-    eventDate: "2026-10-23",
-    weekIndex: 0,
-    dayIndex: 4,
-    show: {
-      dayKey: "friday",
-      titleKey: "oktoberfestTitle",
-      descriptionKey: "oktoberfestDesc",
-      poster: "event-oktoberfest-2026.jpg",
-      dateKey: "oktoberfestDates",
-      timeKey: "evening",
-      locationKey: "poolArea"
-    }
-  },
-  {
-    visibleFrom: "2026-07-13",
-    eventDate: "2026-07-19",
-    weekIndex: 0,
-    dayIndex: 6,
-    show: {
-      dayKey: "sunday",
-      title: "World Cup Final 2026",
-      titleKey: "worldCupFinalTitle",
-      descriptionKey: "worldCupFinalDesc",
-      poster: "show-week1-world-cup-final.jpg",
-      time: "22:00",
-      locationKey: "theatre"
-    }
-  }
-]);
+const SPECIAL_SHOW_OVERRIDES = Object.freeze([]);
 
 const translations = {
   en: {
@@ -229,6 +183,8 @@ const translations = {
     stage: "Stage",
     sea: "Sea",
     pool: "Pool",
+    indoorPool: "Indoor Pool",
+    lobby: "Lobby",
     exceptSunday: "Every day except Sunday",
     radioDesc: "Start your day with the Port Side Morning Radio. Enjoy great music, meet our entertainment team and be the first to discover today’s activities, games and special surprises.",
     morningGymDesc: "Start your morning with an energising workout led by our entertainment team. It activates muscles and joints, improves flexibility and posture, supports blood circulation, reduces stiffness and helps you feel more energetic throughout the day.",
@@ -423,6 +379,8 @@ const translations = {
     stage: "Bühne",
     sea: "Meer",
     pool: "Pool",
+    indoorPool: "Hallenbad",
+    lobby: "Lobby",
     exceptSunday: "Täglich außer sonntags",
     radioDesc: "Beginnen Sie Ihren Urlaubstag mit dem Port Side Morgenradio. Genießen Sie gute Musik, lernen Sie unser Animationsteam kennen und erfahren Sie als Erste alles über die Aktivitäten, Spiele und Überraschungen des Tages.",
     morningGymDesc: "Beginnen Sie den Tag mit einem belebenden Workout gemeinsam mit unserem Animationsteam. Es aktiviert Muskeln und Gelenke, verbessert Beweglichkeit und Körperhaltung, fördert die Durchblutung, löst Verspannungen und schenkt Ihnen mehr Energie für den Tag.",
@@ -617,6 +575,8 @@ const translations = {
     stage: "Sahne",
     sea: "Deniz",
     pool: "Havuz",
+    indoorPool: "Kapalı Havuz",
+    lobby: "Lobby",
     exceptSunday: "Pazar hariç her gün",
     radioDesc: "Güne Port Side Sabah Radyosu ile başlayın. Müziğin keyfini çıkarın, animasyon ekibimizle tanışın ve günün aktiviteleri, oyunları ve sürprizlerinden ilk siz haberdar olun.",
     morningGymDesc: "Animasyon ekibimiz eşliğinde güne enerji dolu başlayın. Sabah Gym kasları ve eklemleri harekete geçirir, esnekliği ve duruşu destekler, kan dolaşımını hızlandırır, kas gerginliğini azaltır ve gün boyu daha zinde hissetmenize yardımcı olur.",
@@ -811,6 +771,8 @@ const translations = {
     stage: "Сцена",
     sea: "Море",
     pool: "Бассейн",
+    indoorPool: "Крытый бассейн",
+    lobby: "Лобби",
     exceptSunday: "Ежедневно, кроме воскресенья",
     radioDesc: "Начните день с утреннего радио Port Side. Наслаждайтесь отличной музыкой, знакомьтесь с нашей командой анимации и первыми узнавайте о мероприятиях, играх и сюрпризах дня.",
     morningGymDesc: "Начните утро с бодрящей тренировки под руководством нашей команды анимации. Она активизирует мышцы и суставы, улучшает гибкость и осанку, поддерживает кровообращение, снимает скованность и помогает чувствовать себя энергичнее в течение дня.",
@@ -1261,6 +1223,7 @@ function renderShowSchedule() {
           </span>
           <strong>${getShowTitle(show)}</strong>
           <span class="programme-time">${getShowTime(show)}</span>
+          <span class="programme-location">${translate(getShowLocationKey(show))}</span>
         </span>
       </button>
     `;
@@ -1290,6 +1253,7 @@ function openShowModal(weekIndex, showIndex) {
   descriptionElement.textContent = description;
   descriptionElement.hidden = !description;
   document.getElementById("showModalTime").textContent = getShowTime(show);
+  document.getElementById("showModalLocation").textContent = translate(getShowLocationKey(show));
   setPoster(document.getElementById("showModalPoster"), show.poster);
 
   if (!modal.open && typeof modal.showModal === "function") modal.showModal();
@@ -1512,7 +1476,9 @@ if (weatherToggle && weatherDetails) {
 loadWeather();
 setInterval(loadWeather, 30 * 60 * 1000);
 
-if ("serviceWorker" in navigator) {
+const isLocalPreview = ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname);
+
+if ("serviceWorker" in navigator && !isLocalPreview) {
   const hadServiceWorkerController = Boolean(navigator.serviceWorker.controller);
   let refreshingForServiceWorker = false;
 

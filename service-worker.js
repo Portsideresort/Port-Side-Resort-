@@ -1,17 +1,21 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v67-live-music-poster`;
+const CACHE_NAME = `${CACHE_PREFIX}v69-christmas-figures-preview`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
-  "./script.js?v=58",
+  "./script.js?v=60",
+  "./christmas.css?v=2",
+  "./christmas-background-v2.jpg",
+  "./show-christmas-show-time-v2.jpg",
+  "./christmas-menu-figures.png",
   "./gallery-config.js?v=1",
   "./gallery.css?v=2",
   "./gallery-frames.js?v=1",
   "./gallery.js?v=2",
   "./gallery-assets/frames-atlas.png",
   "./gallery-assets/frames-manifest.json",
-  "./sudoku-config.js?v=1",
+  "./sudoku-config.js?v=2",
   "./sudoku-i18n.js?v=3",
   "./sudoku.js?v=6",
   "./sudoku-night-pool-bg.jpg",

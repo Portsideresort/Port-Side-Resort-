@@ -1,0 +1,626 @@
+/* Port Side · white, fir green and silver Christmas preview. */
+body.holiday-theme {
+  --navy: #153d31;
+  --navy-2: #204c3d;
+  --navy-3: #315b4c;
+  --cream: #f4f7f4;
+  --paper: #ffffff;
+  --gold: #2d644e;
+  --gold-soft: #98b5a5;
+  --text: #203b30;
+  --muted: #64776c;
+  --white: #ffffff;
+  --silver: #d4ded8;
+  --shadow: 0 22px 65px rgba(32, 69, 49, .09);
+  color: var(--text);
+  background: #f8faf8;
+  color-scheme: light;
+}
+
+.holiday-theme :is(button, a, input, textarea, summary):focus-visible {
+  outline: 3px solid #427c60 !important;
+  outline-offset: 4px;
+}
+
+.holiday-theme :is(h1, h2, h3, h4) { color: #173f30; }
+.holiday-theme :is(.page-glow, .hero-orb) { display: none !important; }
+.holiday-theme .hero {
+  min-height: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.52)), url("christmas-background.jpg") center top / cover no-repeat !important;
+  border-bottom: 1px solid #dbe5dd;
+}
+.holiday-theme .hero-content {
+  min-height: 0 !important;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, 440px);
+  gap: clamp(24px, 5vw, 65px);
+  padding-top: 48px !important;
+  padding-bottom: 62px !important;
+}
+.holiday-theme .stage-copy { min-height: 0; }
+.holiday-theme .stage-title-wrap { padding: 26px 8px; }
+.holiday-theme .stage-hotel {
+  color: #2f5c46;
+  font-size: clamp(1.15rem, 2.25vw, 2.1rem);
+  letter-spacing: .12em;
+  text-shadow: none;
+}
+.holiday-theme .stage-stars {
+  color: #8b9c92;
+  text-shadow: 0 1px 0 #fff;
+  font-size: 1rem;
+  margin: 17px 0 24px;
+}
+.holiday-theme .stage-title-wrap h1 {
+  color: #164833 !important;
+  font-size: clamp(2.65rem, 4.9vw, 5.1rem) !important;
+  line-height: 1.02 !important;
+  font-weight: 500;
+  text-shadow: 0 2px 0 rgba(255,255,255,.9) !important;
+  letter-spacing: -.025em;
+}
+.holiday-theme .stage-ornament { color: #5a8069; margin-top: 24px; }
+.holiday-theme .stage-ornament span { background: linear-gradient(90deg, transparent, #b4c4b8, transparent); }
+.holiday-theme .scroll-indicator { display: none; }
+.holiday-theme .nav { min-height: 72px; padding-top: 10px; }
+.holiday-theme :is(.nav-link, .lang-btn) { color: #496653; text-shadow: none; }
+.holiday-theme .lang-switcher { background: rgba(255,255,255,.88); border: 1px solid #d6e1d8; box-shadow: 0 8px 23px rgba(35,76,52,.06); }
+.holiday-theme .lang-btn.active { color: #fff; background: #23573e; box-shadow: none; }
+.holiday-theme .nav-weather { color: #365743; background: rgba(255,255,255,.91); border-color: #d1ddd4; box-shadow: 0 7px 21px rgba(33,70,48,.05); }
+.holiday-theme :is(.nav-weather-temp, .nav-weather-place) { color: #365b46; }
+.holiday-theme .weather-details { color: #244b36; background: #fff; border-color: #cbdacf; box-shadow: var(--shadow); }
+.holiday-theme :is(.weather-details-head strong, .weather-detail-grid strong) { color: #244b36; }
+.holiday-theme :is(.weather-details-head span, #weatherUpdatedSmall, .weather-detail-grid span) { color: #687d6e; }
+.holiday-theme .weather-detail-grid > div { background: #f2f7f3; border-color: #dbe5dd; }
+
+.holiday-theme .hero-tools { position: relative; z-index: 3; }
+.holiday-theme .section-shortcuts-track { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.holiday-theme .section-shortcut {
+  color: #365f48;
+  background: linear-gradient(145deg, rgba(255,255,255,.99), rgba(236,243,237,.94));
+  border-color: #cfddd2;
+  box-shadow: 0 10px 27px rgba(36,73,47,.07), inset 0 1px 0 #fff;
+  text-shadow: none;
+}
+.holiday-theme .section-shortcut::after { border-color: #edf3ee; }
+.holiday-theme .section-shortcut-icon {
+  color: #42684f;
+  background: linear-gradient(145deg, #fff, #dde7df);
+  border-color: #bdcfc1;
+  box-shadow: 0 4px 12px rgba(34,72,47,.08), inset 0 1px 0 #fff;
+}
+.holiday-theme .section-shortcut strong { text-shadow: none; }
+.holiday-theme .section-shortcut:hover { color: #15472d; border-color: #80a58b; box-shadow: 0 15px 30px rgba(35,75,48,.12); }
+.holiday-theme .wheel-promo { color: #214c35; background: linear-gradient(105deg, rgba(255,255,255,.97), rgba(235,244,236,.96)); border-color: #c9d9ce; box-shadow: 0 12px 30px rgba(33,72,47,.07); }
+.holiday-theme .wheel-promo-icon { color: #38634b; border-color: #c1d2c5; background: linear-gradient(145deg, #fff, #e6eee8); box-shadow: 0 8px 20px rgba(38,80,50,.06); }
+.holiday-theme .wheel-promo-copy > span { color: #738c79; }
+.holiday-theme .wheel-promo-copy > strong { color: #244d37; }
+.holiday-theme .wheel-promo-copy p { color: #647c6d; }
+.holiday-theme .wheel-promo-button { color: #fff; background: #245a3e; border-color: #245a3e; box-shadow: 0 8px 20px rgba(34,82,53,.14); }
+
+.holiday-theme :is(.section, .mini-disco-section, .game-invite-section, .music-library-section, .sudoku-section) { padding-block: 72px; }
+.holiday-theme :is(.light-section, .dark-section, .mini-disco-section, .game-invite-section, .music-library-section, .sudoku-section, .contact-section) { color: #244432; background: #fff !important; }
+.holiday-theme #shows { padding-top: 54px; background: #f8faf8 !important; border-bottom: 1px solid #e1e9e2; }
+.holiday-theme #activities { background: #fff !important; }
+.holiday-theme :is(.section-heading h2, .music-library-copy h2, .game-invite-copy h2, .sudoku-heading h2, .mini-disco-content h2) { color: #1c4a34; text-shadow: none; }
+.holiday-theme :is(.section-kicker, .section-kicker.gold) { color: #72937d; }
+.holiday-theme :is(.section-intro, .section-intro.muted, .music-library-copy > p:not(.section-kicker), .game-invite-intro, .sudoku-intro) { color: #63796b; }
+.holiday-theme .section-heading { margin-bottom: 31px; }
+.holiday-theme .tonight-card { background: #fff; border-color: #cbdacf; border-radius: 27px; box-shadow: 0 26px 65px rgba(37,72,47,.13); }
+.holiday-theme .tonight-poster.has-image { background-color: #f7faf7; }
+.holiday-theme .tonight-info { background: #fff; padding: 20px 24px 22px !important; }
+.holiday-theme .tonight-info h2 { color: #214f37; font-family: Georgia, serif; font-weight: 500; font-size: clamp(1.75rem, 2.6vw, 2.4rem) !important; letter-spacing: -.025em; }
+.holiday-theme .show-badge { color: #fff; background: #2b5e42; border-color: #2b5e42; }
+.holiday-theme .tonight-meta span { color: #54715e; background: #edf4ee; border: 1px solid #dbe7de; }
+.holiday-theme .programme-tabs { background: #e9efea; border-color: #d6e1d8; box-shadow: inset 0 1px 3px rgba(40,72,49,.04); }
+.holiday-theme .programme-tab { color: #6b8273; }
+.holiday-theme .programme-tab.active { color: #fff; background: linear-gradient(125deg, #2e6447, #174c32); box-shadow: 0 8px 20px rgba(34,84,52,.15); }
+.holiday-theme .programme-tab:hover:not(.active) { color: #24523a; }
+.holiday-theme .show-programme-grid { scrollbar-color: #acc2b2 #eef3ee; }
+.holiday-theme .show-programme-card { color: #254b36; border-color: #d5e1d8; background: #fff; box-shadow: 0 10px 28px rgba(33,70,48,.07); }
+.holiday-theme .show-programme-card.is-tonight { border-color: #437a56; box-shadow: 0 10px 28px rgba(42,92,60,.13); }
+.holiday-theme .show-programme-card:hover { background: #fff; border-color: #7b9d86; }
+.holiday-theme .programme-poster.has-image { background-color: #f8faf8; }
+.holiday-theme .programme-day { color: #5d7e67; }
+.holiday-theme .programme-tonight { color: #fff; background: #42734e; }
+.holiday-theme .programme-card-body > strong { color: #284f38; }
+.holiday-theme :is(.programme-time, .programme-location) { color: #708775; }
+.holiday-theme .programme-location { display: block; margin-top: 6px; font-size: .66rem; line-height: 1.4; font-weight: 650; }
+.holiday-theme .show-modal { color: #284b36; border-color: #c7d8cb; background: #fff; box-shadow: 0 30px 100px rgba(21,56,34,.25); }
+.holiday-theme .show-modal::backdrop { background: rgba(20,52,34,.36); backdrop-filter: blur(8px); }
+.holiday-theme .show-modal-close { color: #fff; border-color: #b3c8b9; background: rgba(34,79,49,.9); }
+.holiday-theme .show-modal-poster.has-image { background-color: #f7faf7; }
+.holiday-theme .show-modal-content { padding: 28px 34px 32px; }
+.holiday-theme .show-modal-content h3 { color: #235035; font-family: Georgia, serif; font-size: clamp(2.2rem, 4.2vw, 3.6rem); font-weight: 500; }
+.holiday-theme .show-modal-content > p { color: #6c8171; }
+.holiday-theme :is(.show-modal-time, .show-modal-location) { color: #2b553a; background: #edf4ee; border: 1px solid #dae7de; }
+.holiday-theme .show-modal-time { margin-top: 18px; }
+.holiday-theme .show-modal-location { margin-top: 10px; }
+.holiday-theme :is(.show-modal-time span, .show-modal-location span) { color: #718674; }
+
+.holiday-theme .wellness-feature { color: #244c34; background: linear-gradient(140deg, #f9fcf9, #ecf3ed) !important; border-color: #c9dacf; box-shadow: 0 18px 55px rgba(36,78,48,.07); }
+.holiday-theme :is(.wellness-feature::before, .wellness-feature::after) { opacity: .12; }
+.holiday-theme .wellness-emblem { color: #527d5e; background: #fff; border-color: #c5d9cb; box-shadow: 0 10px 25px rgba(44,82,52,.07); }
+.holiday-theme .wellness-kicker { color: #70917a; }
+.holiday-theme .wellness-feature-heading h3 { color: #294f36; }
+.holiday-theme .wellness-feature-heading > p { color: #6d8373; border-color: #c9d9ce; }
+.holiday-theme .wellness-card { color: #355540; background: #fff; border-color: #d4e1d6; box-shadow: 0 13px 33px rgba(31,74,46,.09); }
+.holiday-theme .wellness-card-grid > :only-child { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: stretch; }
+.holiday-theme .wellness-card-grid > :only-child .wellness-card-image { height: 100%; min-height: 290px; }
+.holiday-theme .wellness-card-body { align-self: center; padding: 25px 26px; }
+.holiday-theme :is(.wellness-time, .wellness-frequency) { color: #35583f; background: rgba(255,255,255,.95); border-color: #d4e2d6; box-shadow: 0 5px 14px rgba(28,62,38,.08); }
+.holiday-theme .wellness-description { color: #607969; }
+.holiday-theme .wellness-poster-copy h4 { color: #fff !important; text-shadow: 0 2px 10px rgba(6,36,23,.45); }
+.holiday-theme .wellness-poster-copy .wellness-meta { color: #f1f7f2; }
+.holiday-theme .wellness-reservation { color: #3d674a; background: #f0f6f1; border-color: #d3e1d6; box-shadow: none; }
+.holiday-theme .wellness-reservation span { color: #477454; }
+.holiday-theme .activity-card-visual { background: #fff; border-color: #dce7de; box-shadow: 0 12px 28px rgba(32,72,44,.06); }
+.holiday-theme .activity-time { color: #fff; background: #36694a; }
+.holiday-theme .activity-frequency { color: #68816f; background: #f0f5f0; border-color: #dbe6dc; }
+.holiday-theme .activity-card-visual h3 { color: #264d35; }
+.holiday-theme .activity-location { color: #70917c; }
+.holiday-theme .activity-description { color: #6c8273; }
+.holiday-theme .activity-image { border-color: #e1e9e3; }
+.holiday-theme :is(.activity-benefits, .wellness-benefits) { border-top-color: #dee8df; }
+.holiday-theme :is(.activity-benefits summary, .wellness-benefits summary) { color: #487052; }
+.holiday-theme :is(.activity-benefits summary::after, .wellness-benefits summary::after) { color: #4c7557; background: #edf4ee; }
+.holiday-theme :is(.benefit-row, .wellness-benefits .benefit-row) { color: #46604d; background: #f5f8f5; border-color: #e1e9e3; }
+.holiday-theme :is(.benefit-icon, .wellness-benefits .benefit-icon) { color: #598163; background: #e7f0e8; }
+.holiday-theme :is(.benefit-row strong, .wellness-benefits .benefit-row strong) { color: #365a40; }
+.holiday-theme :is(.benefit-row p, .wellness-benefits .benefit-row p) { color: #728477; }
+.holiday-theme .mini-disco-section { padding-top: 0; }
+.holiday-theme .mini-disco-strip { border-color: #cdded1; background: #eff5ef; box-shadow: 0 15px 40px rgba(32,72,44,.06); }
+.holiday-theme .mini-disco-content { background: linear-gradient(120deg, #f7faf7, #edf4ee); }
+.holiday-theme .mini-disco-meta { color: #6a8372; }
+.holiday-theme .special-event-time { color: #fff; background: #3b6b4b; }
+.holiday-theme .special-event-location { color: #5b8065; }
+.holiday-theme .mini-disco-content > p:last-child { color: #6a8272; }
+.holiday-theme .sunday-dayoff-card { color: #385941; border-color: #cfdfd2; background: #fff; box-shadow: 0 12px 30px rgba(39,76,47,.07); }
+.holiday-theme .sunday-dayoff-kicker { color: #7b9682; }
+.holiday-theme .sunday-dayoff-copy h2 { color: #2e563c; }
+.holiday-theme .sunday-dayoff-copy p { color: #6f8677; }
+.holiday-theme .sunday-dayoff-copy .sunday-dayoff-note { color: #8a9c8d; }
+
+.holiday-theme .game-invite-section { background: #f4f8f4 !important; }
+.holiday-theme .game-invite-card { color: #2e523b; border-color: #cedfd2; background: radial-gradient(ellipse at 80% 40%, #e3efe5, transparent 56%), linear-gradient(135deg, #fff, #f5faf5) !important; box-shadow: 0 20px 60px rgba(37,77,48,.09); }
+.holiday-theme .game-invite-card::before { background: radial-gradient(circle, rgba(172,201,180,.18), transparent); }
+.holiday-theme .game-invite-copy h2 { color: #26583a; }
+.holiday-theme .game-rule-list > span { color: #50705a; background: #edf4ee; border-color: #d6e4d9; }
+.holiday-theme .game-rule-list b { color: #658e6e; }
+.holiday-theme .game-rule-list strong { color: #55735e; }
+.holiday-theme .game-launch-button { color: #fff; background: linear-gradient(120deg, #326348, #1c4d31); border-color: #28583c; box-shadow: 0 12px 27px rgba(38,86,54,.16); }
+.holiday-theme .game-launch-button > span:last-child { color: #2f6341; background: #fff; }
+.holiday-theme .game-launch-button:hover { box-shadow: 0 16px 32px rgba(38,86,54,.20); }
+.holiday-theme .game-preview-halo { border-color: #c3d9c9; box-shadow: 0 0 40px rgba(131,173,143,.1); }
+.holiday-theme .game-preview-logo { background: rgba(255,255,255,.96); border-color: #c9dece; box-shadow: 0 18px 48px rgba(43,84,53,.13); }
+.holiday-theme .game-preview-logo strong { color: #467451; }
+.holiday-theme .game-preview-item { color: #4f7c58; background: radial-gradient(circle at 30% 25%, #fff, #dcebe0); border-color: #c7dccd; box-shadow: 0 10px 25px rgba(46,84,55,.13); }
+.holiday-theme .game-preview-item.storm { background: linear-gradient(145deg, #eff3f0, #d7e2da); border-color: #ccd9cf; }
+
+.holiday-theme .music-library-section { background: #fff !important; }
+.holiday-theme .music-library-hero { color: #3f644b; background: radial-gradient(ellipse at 95% 20%, #e2eee5, transparent 55%), linear-gradient(130deg, #f6faf6, #edf5ee); border-color: #d4e3d8; box-shadow: 0 20px 50px rgba(42,83,52,.07); }
+.holiday-theme :is(.music-library-meta, .music-library-meta span, .music-library-toolbar > p) { color: #789180; }
+.holiday-theme .music-library-disc { filter: saturate(.65); opacity: .75; }
+.holiday-theme .music-library-label { color: #2e563c; background: #f7faf7; border-color: #b6cdbd; }
+.holiday-theme .music-library-label :is(span, strong, small) { color: #527a5d; }
+.holiday-theme .music-filter-row button { color: #6a8472; background: #f5f8f5; border-color: #d8e4db; }
+.holiday-theme .music-filter-row button.active { color: #fff; background: #3f7050; border-color: #3f7050; }
+.holiday-theme .music-track-card { color: #345d40; background: #fff; border-color: #d8e4da; box-shadow: 0 8px 23px rgba(34,73,45,.045); }
+.holiday-theme .music-track-card.active { background: #eff6f0; border-color: #91b19a; box-shadow: inset 3px 0 0 #4c7d5b; }
+.holiday-theme .music-track-number { color: #4e7958; background: linear-gradient(145deg, #f5faf5, #e0ece3) !important; border-color: #cbdccf; }
+.holiday-theme .music-track-copy small { color: #8a9e8f; }
+.holiday-theme .music-track-copy strong { color: #345f40; }
+.holiday-theme :is(.music-track-copy em, .music-track-duration, .music-track-seek-wrap > span) { color: #7d9384; }
+.holiday-theme .music-track-play { color: #fff; background: #467553; }
+.holiday-theme .music-track-seek { background: #e3ebe5; accent-color: #4c805a; }
+.holiday-theme .music-track-seek::-webkit-slider-thumb { background: #54845f; border-color: #fff; }
+.holiday-theme .music-track-seek::-moz-range-thumb { background: #54845f; border-color: #fff; }
+.holiday-theme .music-track-seek::-moz-range-progress { background: #54845f; }
+.holiday-theme .spotify-collection { color: #3f6249; background: #f4f8f4; border-color: #d4e3d7; box-shadow: 0 16px 40px rgba(39,80,49,.06); }
+.holiday-theme .spotify-kicker { color: #6b9475; }
+.holiday-theme .spotify-collection-heading h3 { color: #345c40; }
+.holiday-theme .spotify-collection-heading > p { color: #78907e; }
+.holiday-theme .spotify-album-card { color: #3e6548; background: #fff; border-color: #d6e4da; }
+.holiday-theme .spotify-album-copy > small { color: #8b9f8e; }
+.holiday-theme .spotify-album-copy > strong { color: #345e40; }
+.holiday-theme .spotify-open { color: #548261; }
+.holiday-theme .spotify-open > span:first-child { color: #fff; background: #588964; }
+.holiday-theme .music-player-panel { color: #42634b; background: rgba(255,255,255,.97); border-color: #cfded3; box-shadow: 0 17px 45px rgba(37,79,47,.13); }
+.holiday-theme .music-player-number { color: #4c7656; background: #e8f1e9; }
+.holiday-theme .music-player-copy small { color: #8a9f8d; }
+.holiday-theme .music-player-copy strong { color: #3c6547; }
+.holiday-theme .music-player-copy em { color: #7e9683; }
+.holiday-theme :is(.music-player-controls button, .music-volume-control button) { color: #6f8b76; }
+.holiday-theme .music-player-controls .music-main-play { color: #fff; background: #4b7b58; }
+.holiday-theme .music-progress-wrap { color: #8a9e8f; }
+.holiday-theme :is(.music-progress-wrap input, .music-volume-control input) { background: linear-gradient(90deg, #6e9a78 var(--progress), #e4ece5 var(--progress)); }
+
+.holiday-theme .sudoku-section { background: #f4f8f4 !important; }
+.holiday-theme :is(.sudoku-section::before, .sudoku-section::after) { opacity: .08; }
+.holiday-theme .sudoku-daily-note { color: #64836d; background: #fff; border-color: #d5e4d8; }
+.holiday-theme .sudoku-daily-note > span { color: #6e9879; }
+.holiday-theme .sudoku-daily-note p { color: #7a9382; }
+.holiday-theme .sudoku-card { color: #476a4f; border-color: #c7dccd; background: #fff; box-shadow: 0 21px 55px rgba(36,79,48,.09); }
+.holiday-theme :is(.sudoku-board-panel, .sudoku-controls) { background: #fff; }
+.holiday-theme .sudoku-board-panel { border-color: #dce8df; }
+.holiday-theme :is(.sudoku-board-label, .sudoku-control-heading p, .sudoku-clock > span) { color: #7b9582; }
+.holiday-theme .sudoku-clock strong { color: #507959; }
+.holiday-theme .sudoku-grid { background: #fcfdfc; border-color: #64816a; box-shadow: 0 10px 35px rgba(32,72,44,.04); }
+.holiday-theme .sudoku-cell { color: #2d6840; background: #fff; border-color: #dbe4dd; }
+.holiday-theme .sudoku-cell.is-fixed { color: #385a3f; background: #f2f6f2; }
+.holiday-theme .sudoku-cell.sudoku-box-right { border-right-color: #9cb2a2; }
+.holiday-theme .sudoku-cell.sudoku-box-bottom { border-bottom-color: #9cb2a2; }
+.holiday-theme .sudoku-cell.is-selected { color: #1f6333; background: #d8eadb; box-shadow: inset 0 0 0 2px #5f946b; }
+.holiday-theme .sudoku-cell.is-related:not(.is-selected) { background: #f0f6f1; }
+.holiday-theme .sudoku-cell.is-same-number:not(.is-selected) { background: #e1eee4; }
+.holiday-theme .sudoku-cell.is-wrong { color: #ab4b44; background: #fae7e3; }
+.holiday-theme .sudoku-cell.is-correct { color: #397248; background: #e4f1e7; }
+.holiday-theme .sudoku-board-overlay { color: #4a7154; background: rgba(250,253,250,.88); }
+.holiday-theme .sudoku-board-overlay > span { color: #86a78d; }
+.holiday-theme .sudoku-board-overlay > strong { color: #4b6c53; }
+.holiday-theme .sudoku-board-overlay > p { color: #7b9180; }
+.holiday-theme :is(.sudoku-number-button, .sudoku-action-button, .sudoku-clock button) { color: #52745a; background: #f4f8f4; border-color: #cfdfd3; }
+.holiday-theme .sudoku-number-button:hover:not(:disabled) { color: #345f40; background: #e1eee4; }
+.holiday-theme .sudoku-number-button.is-erase { color: #728a78; }
+.holiday-theme .sudoku-control-icon { color: #678c6f; background: #edf5ee; border-color: #d7e5db; }
+.holiday-theme .sudoku-control-heading small { color: #7f9785; }
+.holiday-theme :is(.sudoku-join-form h3, .sudoku-player-bar strong, .sudoku-rules h3) { color: #456c4e; }
+.holiday-theme :is(.sudoku-join-form p, .sudoku-join-form small, .sudoku-rules, .sudoku-local-note) { color: #728c7a; }
+.holiday-theme .sudoku-join-form label { color: #608169; }
+.holiday-theme .sudoku-join-form input { color: #355e40; background: #fbfdfb; border-color: #c8dccc; }
+.holiday-theme .sudoku-start-button { color: #fff; background: #467653; border-color: #467653; }
+.holiday-theme :is(.sudoku-progress > span, .sudoku-player-bar span) { color: #819a87; }
+.holiday-theme .sudoku-progress > strong { color: #517e5c; }
+.holiday-theme .sudoku-progress progress { background: #e2ebe4; }
+.holiday-theme .sudoku-progress progress::-webkit-progress-bar { background: #e2ebe4; }
+.holiday-theme .sudoku-progress progress::-webkit-progress-value { background: #6e9c79; }
+.holiday-theme .sudoku-progress progress::-moz-progress-bar { background: #6e9c79; }
+.holiday-theme .sudoku-action-button > span:first-child { color: #7b9d83; }
+.holiday-theme .sudoku-action-button.sudoku-action-new { color: #588462; background: #edf5ef; border-color: #cbded1; }
+.holiday-theme .sudoku-leaderboard { color: #4e7157; background: #fff; border-color: #cddfd2; }
+.holiday-theme .sudoku-leaderboard h3 { color: #62866c; }
+.holiday-theme .sudoku-leaderboard-heading p { color: #819787; }
+.holiday-theme .sudoku-demo-label { color: #789381; background: #f5f9f5; border-color: #d3e2d7; }
+.holiday-theme #sudokuLeaderboardEmpty { color: #8a9e8e; border-color: #d0e0d5; }
+.holiday-theme .sudoku-leaderboard th { color: #91a295; }
+.holiday-theme .sudoku-leaderboard td { color: #5c8065; border-top-color: #e1eae4; }
+.holiday-theme .sudoku-leaderboard td:first-child { color: #8ba091; }
+.holiday-theme .sudoku-leaderboard td:last-child { color: #4f7c5a; }
+.holiday-theme .sudoku-status { color: #6d8e77; }
+.holiday-theme .sudoku-status.is-error, .holiday-theme .sudoku-form-error { color: #a95b50 !important; }
+.holiday-theme .sudoku-status.is-success { color: #4a855b; }
+.holiday-theme .sudoku-text-button { color: #6b9174; }
+
+.holiday-theme .guest-gallery, .holiday-theme .hero-tools > .guest-gallery {
+  color: #385e43;
+  background: linear-gradient(140deg, rgba(255,255,255,.97), rgba(241,247,241,.95));
+  border-color: #cddfd1;
+  box-shadow: 0 13px 33px rgba(34,75,46,.08), inset 0 1px 0 #fff;
+}
+.holiday-theme .guest-gallery-kicker { color: #819c89; }
+.holiday-theme .guest-gallery h2 { color: #345d40; }
+.holiday-theme :is(.guest-gallery-intro, .gallery-status) { color: #819486; }
+.holiday-theme .gallery-photo-card { background: #fff; border-color: #dce7df; }
+.holiday-theme .gallery-photo-open { background: #eef4ef; }
+.holiday-theme .gallery-photo-copy strong { color: #43644b; }
+.holiday-theme .gallery-photo-copy p { color: #83978a; }
+.holiday-theme .gallery-button { color: #fff; background: #4b7a58; border-color: #4b7a58; }
+.holiday-theme .gallery-button-secondary, .holiday-theme .gallery-segment [aria-pressed="false"] { color: #6f8f77; background: #f2f7f3; border-color: #ccdcd1; }
+.holiday-theme .gallery-text-button { color: #6d9477; }
+.holiday-theme .gallery-like-button { color: #73947c; background: #f4f8f4; border-color: #d5e3d9; }
+.holiday-theme .gallery-like-button[aria-pressed="true"] { color: #40764e; background: #e3f0e6; border-color: #92b39a; }
+.holiday-theme .gallery-dialog { color: #4f7058; background: #fff; border-color: #b8cebf; box-shadow: 0 25px 85px rgba(27,66,40,.2); }
+.holiday-theme .gallery-dialog::backdrop { background: rgba(31,60,40,.35); }
+.holiday-theme .gallery-dialog-header { color: #456b4e; background: #f9fcf9; border-bottom-color: #e0eae3; }
+.holiday-theme .gallery-dialog-header h2 { color: #456b4e; }
+.holiday-theme .gallery-icon-button { color: #60836a; background: #edf4ee; border-color: #cadad0; }
+.holiday-theme .gallery-preview-wrap { background: #eef4ef; }
+.holiday-theme :is(.gallery-preview-caption, .gallery-help, .gallery-private-note, .gallery-viewer-caption, .gallery-caption-counter) { color: #82998a; }
+.holiday-theme .gallery-preview-notice { color: #718d79; background: #f2f7f3; border-color: #d3e2d7; }
+.holiday-theme :is(.gallery-field label, .gallery-editor-fields legend, .gallery-frame-heading) { color: #6a8d74; }
+.holiday-theme .gallery-editor-fields input:not([type="checkbox"]), .holiday-theme .gallery-editor-fields textarea { color: #4b7355; background: #fbfdfb; border-color: #ccdcd1; }
+.holiday-theme .gallery-editor-fields input::placeholder, .holiday-theme .gallery-editor-fields textarea::placeholder { color: #a0b2a4; }
+.holiday-theme .gallery-frame-option { color: #819c89; background: #f5f9f5; }
+.holiday-theme .gallery-frame-option[aria-pressed="true"] { border-color: #83a78f; background: #e6f0e8; }
+.holiday-theme .gallery-consent { background: #f1f7f2; border-color: #ccdfd1; }
+.holiday-theme .gallery-consent span { color: #789581; }
+.holiday-theme .gallery-consent input { accent-color: #5e8c6a; }
+.holiday-theme .gallery-editor-status { color: #749781; }
+.holiday-theme .gallery-mine { border-color: #d7e4db; }
+.holiday-theme .gallery-mine h3 { color: #5e8668; }
+.holiday-theme .gallery-button-danger { color: #9b5c55; background: #fcf2f0; border-color: #e7c8c3; }
+.holiday-theme #galleryDeleteName { color: #547a5d; }
+
+.holiday-theme .contact-card { color: #4e7559; background: #f8fbf8; border-color: #d1e1d5; box-shadow: 0 12px 28px rgba(33,75,46,.05); }
+.holiday-theme .contact-card :is(span, strong, p) { color: inherit; }
+.holiday-theme .contact-card:hover { color: #315e3e; border-color: #9dbba6; background: #f0f6f1; }
+.holiday-theme .contact-shell > div:first-child p:last-child { color: #667e6f; }
+.holiday-theme footer { color: #6d8775; background: #f5f9f5; border-top: 1px solid #dce8df; }
+.holiday-theme footer :is(strong, p, .footer-note) { color: #6b8272; }
+.holiday-theme .footer-logo { filter: none; }
+
+/* Small secondary copy remains readable on the white seasonal surfaces. */
+.holiday-theme :is(.guest-gallery-intro, .gallery-status, .gallery-photo-copy p,
+  .gallery-help, .gallery-private-note, .gallery-preview-caption, .gallery-viewer-caption,
+  .gallery-caption-counter, .gallery-consent span, .gallery-preview-notice,
+  .music-track-copy small, .music-track-copy em, .music-track-duration,
+  .music-track-seek-wrap > span, .music-player-copy small, .music-player-copy em,
+  .spotify-album-copy > small, .spotify-collection-heading > p,
+  .sudoku-join-form p, .sudoku-join-form small, .sudoku-join-form label,
+  .sudoku-rules, .sudoku-local-note, .sudoku-demo-label, .sudoku-leaderboard-heading p,
+  .sudoku-leaderboard th, #sudokuLeaderboardEmpty, .sudoku-board-overlay > p) {
+  color: #617b69;
+}
+
+@media (max-width: 1020px) {
+  .holiday-theme .hero-content { grid-template-columns: 1fr; gap: 22px; padding-top: 30px !important; padding-bottom: 42px !important; }
+  .holiday-theme .hero-side { max-width: 680px; }
+  .holiday-theme .stage-title-wrap { padding-block: 16px; }
+  .holiday-theme .stage-title-wrap h1 { font-size: clamp(3rem, 6vw, 4.6rem) !important; }
+  .holiday-theme .hero-tools .section-shortcuts-track { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; overflow: visible; }
+  .holiday-theme .hero-tools .section-shortcut { min-width: 0; min-height: 80px; flex: initial; border-radius: 20px; }
+}
+
+@media (max-width: 760px) {
+  .holiday-theme .wellness-card-grid > :only-child { grid-template-columns: 1fr; }
+  .holiday-theme .wellness-card-grid > :only-child .wellness-card-image { height: 240px; min-height: 0; }
+  .holiday-theme .wellness-card-body { padding: 20px; }
+  .holiday-theme :is(.section, .game-invite-section, .music-library-section, .sudoku-section) { padding-block: 54px; }
+  .holiday-theme .mini-disco-section { padding-block: 0 54px; }
+  .holiday-theme #shows { padding-top: 34px; }
+}
+
+@media (max-width: 560px) {
+  .holiday-theme .hero { background-position: center top !important; }
+  .holiday-theme .nav { min-height: 62px; padding-top: 4px; }
+  .holiday-theme .hero-content { gap: 17px; padding-top: 27px !important; padding-bottom: 35px !important; }
+  .holiday-theme .stage-title-wrap { padding: 11px 2px; }
+  .holiday-theme .stage-hotel { font-size: clamp(1rem, 4.2vw, 1.4rem); letter-spacing: .075em; }
+  .holiday-theme .stage-stars { font-size: .75rem; margin: 14px 0 18px; }
+  .holiday-theme .stage-title-wrap h1 { font-size: clamp(2.45rem, 9.6vw, 3.5rem) !important; line-height: 1 !important; }
+  .holiday-theme .stage-ornament { width: 64%; margin-top: 20px; }
+  .holiday-theme .tonight-info { padding: 18px 20px !important; }
+  .holiday-theme .tonight-info h2 { font-size: 1.75rem !important; }
+  .holiday-theme .hero-tools .section-shortcut { min-height: 66px; padding: 7px 2px; border-radius: 18px; }
+  .holiday-theme .hero-tools .section-shortcuts-track { gap: 4px; }
+  .holiday-theme .section-shortcut-icon { width: 25px; height: 25px; font-size: .72rem; }
+  .holiday-theme .section-shortcut strong { font-size: .43rem; letter-spacing: .02em; }
+  .holiday-theme .wheel-promo { border-radius: 20px; }
+  .holiday-theme .wellness-feature { padding: 19px 12px 14px; border-radius: 24px; }
+  .holiday-theme .wellness-card-grid > :only-child .wellness-card-image { height: 218px; }
+  .holiday-theme .wellness-card-body { padding: 17px 15px; }
+  .holiday-theme .show-modal-content { padding: 24px; }
+  .holiday-theme .show-modal-content h3 { font-size: 2.2rem; }
+  .holiday-theme .gallery-dialog { border-radius: 17px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-theme *, .holiday-theme *::before, .holiday-theme *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
+
+/* Festive revision · richer evergreen, soft silver and illustrated Christmas figures. */
+body.holiday-theme {
+  --cream: #e3ebe5;
+  --paper: #eaf0eb;
+  --silver: #bdcdc2;
+  --shadow: 0 22px 65px rgba(24, 62, 40, .13);
+  background: #dce6de;
+}
+.holiday-theme .hero {
+  background: linear-gradient(180deg, rgba(8,38,26,.08), rgba(9,42,29,.29)), url("christmas-background-v2.jpg") center center / cover no-repeat !important;
+  border-bottom-color: #89a28f;
+}
+.holiday-theme .stage-hotel { color: #e2eae3; text-shadow: 0 2px 16px rgba(4,29,17,.62); }
+.holiday-theme .stage-stars { color: #c5d4c9; text-shadow: 0 2px 12px rgba(3,24,14,.6); }
+.holiday-theme .stage-title-wrap h1 {
+  color: #f0f4ef !important;
+  text-shadow: 0 3px 20px rgba(3,28,15,.6) !important;
+}
+.holiday-theme .stage-ornament { color: #c6d7c9; }
+.holiday-theme .stage-ornament span { background: linear-gradient(90deg, transparent, #b9cdbc, transparent); }
+.holiday-theme .nav-link { color: #e1ebe3; }
+.holiday-theme .lang-switcher { background: rgba(25,64,43,.88); border-color: #799a83; box-shadow: 0 8px 25px rgba(3,28,15,.15); }
+.holiday-theme .lang-btn { color: #d8e5dc; }
+.holiday-theme .lang-btn.active { color: #204b31; background: #d6e3d8; }
+.holiday-theme .nav-weather { color: #e7efe9; background: rgba(28,67,46,.91); border-color: #7d9e87; box-shadow: 0 7px 21px rgba(3,28,15,.15); }
+.holiday-theme :is(.nav-weather-temp, .nav-weather-place) { color: #d8e6dc; }
+.holiday-theme .weather-details { background: #dfe9e1; border-color: #adc4b3; }
+.holiday-theme .weather-detail-grid > div { background: #d2e1d5; border-color: #b6cdbd; }
+
+.holiday-theme .hero-tools > .guest-gallery {
+  color: #e1ebe4;
+  background: linear-gradient(135deg, rgba(41,83,56,.96), rgba(21,61,39,.96)) !important;
+  border-color: rgba(180,205,187,.63);
+  box-shadow: 0 17px 38px rgba(3,29,16,.22), inset 0 1px 0 rgba(220,236,222,.17);
+}
+.holiday-theme .hero-tools > .guest-gallery :is(.guest-gallery-kicker, .guest-gallery-intro, .gallery-status) { color: #c0d4c5; }
+.holiday-theme .hero-tools > .guest-gallery .guest-gallery-intro { color: #c7ddcf !important; }
+.holiday-theme .hero-tools > .guest-gallery h2 { color: #f0f4ed; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-photo-card { background: #d8e5dc; border-color: #93af9d; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-photo-copy strong { color: #2d583c; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-text-button { color: #d0e0d3; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-button { color: #224c32; background: #d0dfd3; border-color: #b2cab8; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-like-button { color: #3d694b; background: #e3ece4; border-color: #bad1c1; }
+.holiday-theme .hero-tools > .guest-gallery .gallery-like-button[aria-pressed="true"] { color: #1b6335; background: #bed6c3; border-color: #87b295; }
+
+.holiday-theme .hero-tools .section-shortcuts-track {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  overflow: visible;
+}
+.holiday-theme .hero-tools .section-shortcut {
+  min-width: 0;
+  min-height: 138px;
+  gap: 9px;
+  padding: 13px 6px 15px;
+  border-radius: 24px;
+  color: #e2eee5;
+  background: linear-gradient(145deg, rgba(46,91,62,.95), rgba(22,62,41,.95));
+  border-color: rgba(166,198,177,.7);
+  box-shadow: 0 13px 29px rgba(3,31,17,.2), inset 0 1px 0 rgba(226,240,229,.18);
+}
+.holiday-theme .hero-tools .section-shortcut::before { display: none; }
+.holiday-theme .hero-tools .section-shortcut::after { border-color: rgba(196,219,202,.09); }
+.holiday-theme .hero-tools .section-shortcut:hover {
+  color: #fff;
+  background: linear-gradient(145deg, rgba(63,111,78,.97), rgba(30,76,48,.97));
+  border-color: #c2d9c9;
+  box-shadow: 0 16px 34px rgba(3,31,17,.28);
+}
+.holiday-theme .hero-tools .section-shortcut strong {
+  color: #e8f0e9;
+  font-size: .58rem;
+  line-height: 1.2;
+  letter-spacing: .065em;
+  text-shadow: 0 1px 5px rgba(3,28,15,.38);
+}
+.holiday-theme .holiday-figure {
+  display: block;
+  flex: 0 0 auto;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: url("christmas-menu-figures.png");
+  background-size: 300% 200%;
+  background-repeat: no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 8px rgba(3,28,14,.24));
+}
+.holiday-theme .holiday-figure--activities { background-position: 100% 100%; }
+.holiday-theme .holiday-figure--shows { background-position: 50% 100%; }
+.holiday-theme .holiday-figure--music { background-position: 100% 0%; }
+.holiday-theme .holiday-figure--game { background-position: 0% 0%; }
+.holiday-theme .holiday-figure--sudoku { background-position: 0% 100%; }
+.holiday-theme .holiday-figure--contact { background-position: 50% 0%; }
+.holiday-theme .wheel-promo {
+  color: #dfebe2;
+  background: linear-gradient(110deg, rgba(38,83,54,.98), rgba(23,66,41,.98));
+  border-color: rgba(165,196,174,.68);
+  box-shadow: 0 13px 30px rgba(3,30,16,.2);
+}
+.holiday-theme .wheel-promo-icon { color: #c8dccd; background: transparent; border-color: transparent; box-shadow: none; font-size: 2rem; }
+.holiday-theme .wheel-promo-copy > span { color: #aac8b4; }
+.holiday-theme .wheel-promo-copy > strong { color: #edf3eb; }
+.holiday-theme .wheel-promo-copy p { color: #c1d8c7; }
+.holiday-theme .wheel-promo-button { color: #2a5939; background: linear-gradient(135deg, #e2eae1, #b9cfbf); border-color: #bdd3c3; box-shadow: 0 8px 19px rgba(3,27,15,.18); }
+.holiday-theme .tonight-card { background: #dce7de; border-color: #a5bdad; box-shadow: 0 24px 65px rgba(3,29,16,.28); }
+.holiday-theme .tonight-info { background: #dbe6dc; }
+.holiday-theme .tonight-meta span { color: #41694c; background: #c6d9cb; border-color: #adc8b6; }
+.holiday-theme .show-badge { color: #edf3ec; background: #3b6a47; border-color: #447851; }
+.holiday-theme .tonight-poster.has-image { background-color: #244c33; }
+
+.holiday-theme main { background: #dce6de; }
+.holiday-theme :is(.light-section, .dark-section, .mini-disco-section, .game-invite-section, .music-library-section, .sudoku-section, .contact-section) { background: #e1e9e2 !important; }
+.holiday-theme #shows { background: #d7e3da !important; border-bottom-color: #c0d1c5; }
+.holiday-theme #activities { background: #e5ece5 !important; }
+.holiday-theme .programme-tabs { background: #c2d5c8; border-color: #acc5b4; box-shadow: inset 0 1px 4px rgba(25,66,39,.08); }
+.holiday-theme .show-programme-card { background: #e2eae2; border-color: #b5cbbc; box-shadow: 0 11px 27px rgba(26,68,42,.1); }
+.holiday-theme .show-programme-card:hover { background: #e8eee6; border-color: #789f87; }
+.holiday-theme .show-programme-card.is-tonight { border-color: #4a825b; box-shadow: 0 11px 29px rgba(33,79,46,.17); }
+.holiday-theme .programme-poster.has-image { background-color: #2a5038; }
+.holiday-theme .show-modal { background: #e4ece3; border-color: #9ab7a4; }
+.holiday-theme .show-modal-poster.has-image { background-color: #244d33; }
+.holiday-theme .show-modal-content { background: #e4ece3; }
+.holiday-theme :is(.show-modal-time, .show-modal-location) { background: #cadbce; border-color: #b2cbbb; }
+.holiday-theme .wellness-feature { background: linear-gradient(140deg, #d4e3d6, #c0d6c7) !important; border-color: #a3c0ae; box-shadow: 0 18px 45px rgba(23,65,38,.1); }
+.holiday-theme .wellness-card { background: #e6eee4; border-color: #b2cdbb; }
+.holiday-theme .wellness-card-body { background: #e6eee4; }
+.holiday-theme .wellness-emblem { background: #c9dccd; border-color: #a7c3b0; }
+.holiday-theme .wellness-reservation { background: #d2e3d6; border-color: #accbb7; }
+.holiday-theme .activity-card-visual { background: #eaf0e7; border-color: #bfd3c4; box-shadow: 0 11px 26px rgba(29,72,44,.075); }
+.holiday-theme .activity-frequency { background: #d6e4d8; border-color: #bdd3c5; }
+.holiday-theme :is(.benefit-row, .wellness-benefits .benefit-row) { background: #dce8dd; border-color: #c4d8c9; }
+.holiday-theme .mini-disco-strip { background: #d7e4d9; border-color: #b5cdbd; }
+.holiday-theme .mini-disco-content { background: linear-gradient(120deg, #dee9de, #cadfce); }
+.holiday-theme .game-invite-section { background: #d2e0d5 !important; }
+.holiday-theme .game-invite-card { background: radial-gradient(ellipse at 80% 40%, #b9d2c0, transparent 56%), linear-gradient(135deg, #e3ece0, #cfdfd1) !important; border-color: #a8c5b2; }
+.holiday-theme .game-rule-list > span { background: #c5dacb; border-color: #accab7; }
+.holiday-theme .game-preview-logo { background: #dce8da; border-color: #a7c6af; }
+.holiday-theme .game-preview-item { background: radial-gradient(circle at 30% 25%, #eef1e7, #b8d2bf); border-color: #9fbea9; }
+.holiday-theme .game-preview-halo { border-color: #9dbcaa; }
+.holiday-theme .music-library-section { background: #e1e9e0 !important; }
+.holiday-theme .music-library-hero { background: radial-gradient(ellipse at 95% 20%, #bdd6c5, transparent 55%), linear-gradient(130deg, #dbe7da, #c9dccd); border-color: #adc9b7; }
+.holiday-theme :is(.music-track-card, .spotify-album-card) { background: #e9efe5; border-color: #bcd3c3; }
+.holiday-theme .music-track-card.active { background: #d2e3d5; border-color: #83ac90; }
+.holiday-theme .music-track-number { background: linear-gradient(145deg, #deebdd, #bfd6c6) !important; border-color: #adcbb8; }
+.holiday-theme .spotify-collection { background: #cddfd1; border-color: #a9c6b2; }
+.holiday-theme .music-player-panel { background: rgba(220,233,219,.98); border-color: #9ebda9; }
+.holiday-theme .sudoku-section { background: #cfdfd3 !important; }
+.holiday-theme .sudoku-card { background: #e6eee3; border-color: #a9c7b4; }
+.holiday-theme :is(.sudoku-board-panel, .sudoku-controls) { background: #e6eee3; }
+.holiday-theme .sudoku-cell { background: #f0f4eb; }
+.holiday-theme .sudoku-cell.is-fixed { background: #d4e3d4; }
+.holiday-theme .sudoku-board-overlay { background: rgba(222,234,220,.88); }
+.holiday-theme .sudoku-join-form input { background: #f0f4ea; border-color: #abc6b4; }
+.holiday-theme :is(.sudoku-number-button, .sudoku-action-button, .sudoku-clock button) { background: #d3e3d5; border-color: #adcab7; }
+.holiday-theme .sudoku-leaderboard { background: #e0eadd; border-color: #abc7b5; }
+.holiday-theme .sudoku-demo-label { background: #d4e3d4; border-color: #b7cdbd; }
+.holiday-theme .contact-card { background: #d5e4d7; border-color: #abc7b5; }
+.holiday-theme .contact-card:hover { background: #c6dccb; border-color: #86ad92; }
+.holiday-theme footer { color: #b4cbbc; background: #244b33; border-top-color: #7b9a85; }
+.holiday-theme footer :is(strong, p, .footer-note) { color: #bfd3c5; }
+.holiday-theme .gallery-dialog, .holiday-theme .gallery-dialog-header { background: #dfe9dd; border-color: #a8c3b2; }
+.holiday-theme .gallery-dialog .gallery-photo-card { background: #e8efe4; border-color: #b4cdbd; }
+.holiday-theme .gallery-preview-wrap { background: #c9dccd; }
+.holiday-theme .gallery-editor-fields input:not([type="checkbox"]), .holiday-theme .gallery-editor-fields textarea { background: #edf3e8; border-color: #adc9b7; }
+.holiday-theme .gallery-consent { background: #ccdfd0; border-color: #adc9b6; }
+
+.holiday-theme .holiday-snow {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.holiday-theme .holiday-snow > span {
+  position: absolute;
+  top: -10%;
+  left: 4%;
+  color: #eff5ef;
+  font-size: 20px;
+  line-height: 1;
+  opacity: 0;
+  text-shadow: 0 1px 6px rgba(10,39,23,.16);
+  animation: holiday-snowfall 17s linear infinite;
+  will-change: top, transform;
+}
+.holiday-theme .holiday-snow > span:nth-child(2) { left: 12%; font-size: 12px; animation-duration: 22s; animation-delay: -7s; }
+.holiday-theme .holiday-snow > span:nth-child(3) { left: 22%; font-size: 17px; animation-duration: 19s; animation-delay: -13s; }
+.holiday-theme .holiday-snow > span:nth-child(4) { left: 31%; font-size: 11px; animation-duration: 25s; animation-delay: -18s; }
+.holiday-theme .holiday-snow > span:nth-child(5) { left: 39%; font-size: 24px; animation-duration: 18s; animation-delay: -5s; }
+.holiday-theme .holiday-snow > span:nth-child(6) { left: 48%; font-size: 14px; animation-duration: 23s; animation-delay: -12s; }
+.holiday-theme .holiday-snow > span:nth-child(7) { left: 57%; font-size: 18px; animation-duration: 21s; animation-delay: -16s; }
+.holiday-theme .holiday-snow > span:nth-child(8) { left: 65%; font-size: 11px; animation-duration: 26s; animation-delay: -3s; }
+.holiday-theme .holiday-snow > span:nth-child(9) { left: 73%; font-size: 22px; animation-duration: 18s; animation-delay: -10s; }
+.holiday-theme .holiday-snow > span:nth-child(10) { left: 81%; font-size: 14px; animation-duration: 23s; animation-delay: -20s; }
+.holiday-theme .holiday-snow > span:nth-child(11) { left: 89%; font-size: 19px; animation-duration: 20s; animation-delay: -9s; }
+.holiday-theme .holiday-snow > span:nth-child(12) { left: 96%; font-size: 12px; animation-duration: 24s; animation-delay: -15s; }
+@keyframes holiday-snowfall {
+  0% { top: -10%; transform: translateX(0) rotate(0deg); opacity: 0; }
+  12% { opacity: .66; }
+  88% { opacity: .5; }
+  100% { top: 110%; transform: translateX(24px) rotate(210deg); opacity: 0; }
+}
+@media (max-width: 1020px) {
+  .holiday-theme .hero-tools .section-shortcut { min-height: 126px; padding: 12px 5px; gap: 8px; }
+  .holiday-theme .holiday-figure { width: 68px; height: 68px; }
+  .holiday-theme .hero-tools .section-shortcut strong { font-size: .55rem; }
+}
+@media (max-width: 560px) {
+  .holiday-theme .hero { background-position: center center !important; }
+  .holiday-theme .hero-tools .section-shortcuts-track { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .holiday-theme .hero-tools .section-shortcut { min-height: 110px; padding: 10px 5px; border-radius: 20px; gap: 6px; }
+  .holiday-theme .holiday-figure { width: 60px; height: 60px; }
+  .holiday-theme .hero-tools .section-shortcut strong { font-size: .55rem; letter-spacing: .055em; }
+  .holiday-theme .holiday-snow > span { font-size: 14px; }
+  .holiday-theme .wheel-promo { border-radius: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .holiday-theme .holiday-snow { display: none; }
+}
