@@ -1,10 +1,10 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v69-christmas-figures-preview`;
+const CACHE_NAME = `${CACHE_PREFIX}v70-christmas-activities`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
-  "./script.js?v=60",
+  "./script.js?v=61",
   "./christmas.css?v=2",
   "./christmas-background-v2.jpg",
   "./show-christmas-show-time-v2.jpg",
@@ -42,11 +42,11 @@ const FILES = [
   "./hotel-logo-gold.png",
   "./game-hotel-background.jpg",
   "./activity-radio.jpg",
-  "./activity-morning-gym.jpg",
-  "./activity-boccia.jpg",
-  "./activity-darts.jpg",
+  "./activity-morning-gym-christmas.jpg",
+  "./activity-boccia-christmas.jpg",
+  "./activity-darts-christmas.jpg",
   "./activity-sea-gym.jpg",
-  "./activity-water-gym.jpg",
+  "./activity-water-gym-christmas.jpg",
   "./activity-water-polo.jpg",
   "./activity-aqua-yoga.jpg",
   "./music/",

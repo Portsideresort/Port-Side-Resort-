@@ -36,14 +36,14 @@ scheduleTimedContentRemoval();
 const content = {
   activities: [
     { time: "10:00", titleKey: "radioPortSide", locationKey: "poolArea", descriptionKey: "radioDesc", benefitsKey: "radioBenefits", musclesKey: "radioMuscles", jointsKey: "radioJoints", mindKey: "radioMind", image: "activity-radio.jpg" },
-    { time: "10:15", titleKey: "morningGym", locationKey: "stage", descriptionKey: "morningGymDesc", benefitsKey: "morningGymBenefits", musclesKey: "morningGymMuscles", jointsKey: "morningGymJoints", mindKey: "morningGymMind", image: "activity-morning-gym.jpg" },
-    { time: "10:15", titleKey: "boccia", locationKey: "beach", descriptionKey: "bocciaDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia.jpg" },
-    { time: "11:00", titleKey: "darts", locationKey: "stage", descriptionKey: "dartsDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts.jpg" },
+    { time: "10:30", titleKey: "morningGym", locationKey: "fitnessRoom", descriptionKey: "morningGymDesc", benefitsKey: "morningGymBenefits", musclesKey: "morningGymMuscles", jointsKey: "morningGymJoints", mindKey: "morningGymMind", image: "activity-morning-gym-christmas.jpg" },
+    { time: "10:30", titleKey: "boccia", locationKey: "beach", weatherPermitting: true, descriptionKey: "bocciaDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia-christmas.jpg" },
+    { time: "11:00", titleKey: "darts", locationKey: "lobby", descriptionKey: "dartsDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts-christmas.jpg" },
 
-    { time: "14:30", titleKey: "waterGym", locationKey: "indoorPool", descriptionKey: "waterGymDesc", benefitsKey: "waterGymBenefits", musclesKey: "waterGymMuscles", jointsKey: "waterGymJoints", mindKey: "waterGymMind", image: "activity-water-gym.jpg" },
-    { time: "15:00", titleKey: "boccia", locationKey: "beach", descriptionKey: "bocciaAfternoonDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia.jpg" },
+    { time: "15:00", titleKey: "waterGym", locationKey: "indoorPool", descriptionKey: "waterGymDesc", benefitsKey: "waterGymBenefits", musclesKey: "waterGymMuscles", jointsKey: "waterGymJoints", mindKey: "waterGymMind", image: "activity-water-gym-christmas.jpg" },
+    { time: "15:00", titleKey: "boccia", locationKey: "beach", weatherPermitting: true, descriptionKey: "bocciaAfternoonDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia-christmas.jpg" },
 
-    { time: "16:00", titleKey: "darts", locationKey: "stage", descriptionKey: "dartsAfternoonDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts.jpg" }
+    { time: "16:00", titleKey: "darts", locationKey: "lobby", descriptionKey: "dartsAfternoonDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts-christmas.jpg" }
   ],
   showWeeks: [
     [
@@ -184,6 +184,7 @@ const translations = {
     sea: "Sea",
     pool: "Pool",
     indoorPool: "Indoor Pool",
+    fitnessRoom: "Fitness Room",
     lobby: "Lobby",
     exceptSunday: "Every day except Sunday",
     radioDesc: "Start your day with the Port Side Morning Radio. Enjoy great music, meet our entertainment team and be the first to discover today’s activities, games and special surprises.",
@@ -380,6 +381,7 @@ const translations = {
     sea: "Meer",
     pool: "Pool",
     indoorPool: "Hallenbad",
+    fitnessRoom: "Fitnessraum",
     lobby: "Lobby",
     exceptSunday: "Täglich außer sonntags",
     radioDesc: "Beginnen Sie Ihren Urlaubstag mit dem Port Side Morgenradio. Genießen Sie gute Musik, lernen Sie unser Animationsteam kennen und erfahren Sie als Erste alles über die Aktivitäten, Spiele und Überraschungen des Tages.",
@@ -576,6 +578,7 @@ const translations = {
     sea: "Deniz",
     pool: "Havuz",
     indoorPool: "Kapalı Havuz",
+    fitnessRoom: "Fitness Salonu",
     lobby: "Lobby",
     exceptSunday: "Pazar hariç her gün",
     radioDesc: "Güne Port Side Sabah Radyosu ile başlayın. Müziğin keyfini çıkarın, animasyon ekibimizle tanışın ve günün aktiviteleri, oyunları ve sürprizlerinden ilk siz haberdar olun.",
@@ -772,6 +775,7 @@ const translations = {
     sea: "Море",
     pool: "Бассейн",
     indoorPool: "Крытый бассейн",
+    fitnessRoom: "Фитнес-зал",
     lobby: "Лобби",
     exceptSunday: "Ежедневно, кроме воскресенья",
     radioDesc: "Начните день с утреннего радио Port Side. Наслаждайтесь отличной музыкой, знакомьтесь с нашей командой анимации и первыми узнавайте о мероприятиях, играх и сюрпризах дня.",
@@ -1063,7 +1067,7 @@ function renderActivities() {
           </div>
 
           <h3>${translate(item.titleKey)}</h3>
-          <p class="activity-location">${translate(item.locationKey)}</p>
+          <p class="activity-location">${translate(item.locationKey)}${item.weatherPermitting ? ` · ${translate("weatherPermitting")}` : ""}</p>
           <p class="activity-description">${translate(item.descriptionKey)}</p>
 
           <details class="activity-benefits">
@@ -1098,7 +1102,7 @@ function renderActivities() {
         <span class="mini-time">${item.time}</span>
         <div>
           <strong>${translate(item.titleKey)}</strong>
-          <small>${translate(item.locationKey)}</small>
+          <small>${translate(item.locationKey)}${item.weatherPermitting ? ` · ${translate("weatherPermitting")}` : ""}</small>
         </div>
       </div>
     `).join("");
