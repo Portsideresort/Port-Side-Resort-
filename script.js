@@ -35,7 +35,6 @@ scheduleTimedContentRemoval();
 
 const content = {
   activities: [
-    { time: "10:00", titleKey: "radioPortSide", locationKey: "poolArea", descriptionKey: "radioDesc", benefitsKey: "radioBenefits", musclesKey: "radioMuscles", jointsKey: "radioJoints", mindKey: "radioMind", image: "activity-radio.jpg" },
     { time: "10:30", titleKey: "morningGym", locationKey: "fitnessRoom", descriptionKey: "morningGymDesc", benefitsKey: "morningGymBenefits", musclesKey: "morningGymMuscles", jointsKey: "morningGymJoints", mindKey: "morningGymMind", image: "activity-morning-gym-christmas.jpg" },
     { time: "10:30", titleKey: "boccia", locationKey: "beach", weatherPermitting: true, descriptionKey: "bocciaDesc", benefitsKey: "bocciaBenefits", musclesKey: "bocciaMuscles", jointsKey: "bocciaJoints", mindKey: "bocciaMind", image: "activity-boccia-christmas.jpg" },
     { time: "11:00", titleKey: "darts", locationKey: "lobby", descriptionKey: "dartsDesc", benefitsKey: "dartsBenefits", musclesKey: "dartsMuscles", jointsKey: "dartsJoints", mindKey: "dartsMind", image: "activity-darts-christmas.jpg" },

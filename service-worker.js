@@ -1,10 +1,10 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v70-christmas-activities`;
+const CACHE_NAME = `${CACHE_PREFIX}v71-activities-without-radio`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
-  "./script.js?v=61",
+  "./script.js?v=62",
   "./christmas.css?v=2",
   "./christmas-background-v2.jpg",
   "./show-christmas-show-time-v2.jpg",
