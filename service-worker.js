@@ -1,10 +1,10 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v73-photographic-activity-panels`;
+const CACHE_NAME = `${CACHE_PREFIX}v74-thursday-dayoff`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
-  "./script.js?v=62",
+  "./script.js?v=63",
   "./christmas.css?v=4",
   "./activity-festive-photo.webp",
   "./christmas-background-v2.jpg",

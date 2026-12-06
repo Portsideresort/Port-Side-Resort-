@@ -134,6 +134,7 @@ const wellnessLabels = {
 };
 
 const SHOW_TIME = "21:15";
+const DAY_OFF_UTC_WEEKDAY = 4; // Thursday, using the hotel's Istanbul calendar date.
 const SHOW_CYCLE_START_UTC = Date.UTC(2026, 6, 13);
 const SPECIAL_SHOW_OVERRIDES = Object.freeze([]);
 
@@ -185,7 +186,7 @@ const translations = {
     indoorPool: "Indoor Pool",
     fitnessRoom: "Fitness Room",
     lobby: "Lobby",
-    exceptSunday: "Every day except Sunday",
+    exceptDayOff: "Every day except Thursday",
     radioDesc: "Start your day with the Port Side Morning Radio. Enjoy great music, meet our entertainment team and be the first to discover today’s activities, games and special surprises.",
     morningGymDesc: "Start your morning with an energising workout led by our entertainment team. It activates muscles and joints, improves flexibility and posture, supports blood circulation, reduces stiffness and helps you feel more energetic throughout the day.",
     bocciaDesc: "Enjoy a friendly and relaxing boccia game by the beach.",
@@ -273,10 +274,10 @@ const translations = {
     liveMusicDesc: "Enjoy an evening of live music at Port Side Resort.",
     worldCupFinalTitle: "World Cup Final 2026",
     worldCupFinalDesc: "Argentina vs Spain — watch the 2026 FIFA World Cup Final live on the big screen in the Theatre.",
-    dayOffKicker: "SUNDAY NOTICE",
+    dayOffKicker: "THURSDAY NOTICE",
     dayOffTitle: "Animation Day Off",
     dayOffDescription: "Our animation team is enjoying its weekly day off today. Daily animation activities will continue tomorrow with the same energy.",
-    dayOffNote: "Thank you for your understanding. We wish you a relaxing and wonderful Sunday.",
+    dayOffNote: "Thank you for your understanding. We wish you a relaxing and wonderful Thursday.",
     tropicanaShowDesc: "Tropical rhythms, colourful costumes and energetic dance take the stage.",
     darkSideDesc: "A striking stage experience combining music, atmosphere and performance.",
     michaelJacksonDesc: "An exciting tribute celebrating the music and iconic moves of Michael Jackson.",
@@ -382,7 +383,7 @@ const translations = {
     indoorPool: "Hallenbad",
     fitnessRoom: "Fitnessraum",
     lobby: "Lobby",
-    exceptSunday: "Täglich außer sonntags",
+    exceptDayOff: "Täglich außer donnerstags",
     radioDesc: "Beginnen Sie Ihren Urlaubstag mit dem Port Side Morgenradio. Genießen Sie gute Musik, lernen Sie unser Animationsteam kennen und erfahren Sie als Erste alles über die Aktivitäten, Spiele und Überraschungen des Tages.",
     morningGymDesc: "Beginnen Sie den Tag mit einem belebenden Workout gemeinsam mit unserem Animationsteam. Es aktiviert Muskeln und Gelenke, verbessert Beweglichkeit und Körperhaltung, fördert die Durchblutung, löst Verspannungen und schenkt Ihnen mehr Energie für den Tag.",
     bocciaDesc: "Genießen Sie eine freundliche und entspannte Boccia-Runde am Strand.",
@@ -470,10 +471,10 @@ const translations = {
     liveMusicDesc: "Genießen Sie einen stimmungsvollen Abend mit Live-Musik im Port Side Resort.",
     worldCupFinalTitle: "FIFA-WM-Finale 2026",
     worldCupFinalDesc: "Argentinien gegen Spanien — erleben Sie das Finale der FIFA Fußball-Weltmeisterschaft 2026 live auf der großen Leinwand im Theater.",
-    dayOffKicker: "SONNTAGSHINWEIS",
+    dayOffKicker: "DONNERSTAGSHINWEIS",
     dayOffTitle: "Ruhetag des Animationsteams",
     dayOffDescription: "Unser Animationsteam hat heute seinen wöchentlichen Ruhetag. Die täglichen Animationsaktivitäten gehen morgen mit derselben Energie weiter.",
-    dayOffNote: "Vielen Dank für Ihr Verständnis. Wir wünschen Ihnen einen erholsamen und schönen Sonntag.",
+    dayOffNote: "Vielen Dank für Ihr Verständnis. Wir wünschen Ihnen einen erholsamen und schönen Donnerstag.",
     tropicanaShowDesc: "Tropische Rhythmen, farbenfrohe Kostüme und energiegeladener Tanz erobern die Bühne.",
     darkSideDesc: "Ein eindrucksvolles Bühnenerlebnis aus Musik, Atmosphäre und Performance.",
     michaelJacksonDesc: "Eine mitreißende Hommage an die Musik und legendären Moves von Michael Jackson.",
@@ -579,7 +580,7 @@ const translations = {
     indoorPool: "Kapalı Havuz",
     fitnessRoom: "Fitness Salonu",
     lobby: "Lobby",
-    exceptSunday: "Pazar hariç her gün",
+    exceptDayOff: "Perşembe hariç her gün",
     radioDesc: "Güne Port Side Sabah Radyosu ile başlayın. Müziğin keyfini çıkarın, animasyon ekibimizle tanışın ve günün aktiviteleri, oyunları ve sürprizlerinden ilk siz haberdar olun.",
     morningGymDesc: "Animasyon ekibimiz eşliğinde güne enerji dolu başlayın. Sabah Gym kasları ve eklemleri harekete geçirir, esnekliği ve duruşu destekler, kan dolaşımını hızlandırır, kas gerginliğini azaltır ve gün boyu daha zinde hissetmenize yardımcı olur.",
     bocciaDesc: "Sahilde keyifli ve dostça bir boccia oyununa katılın.",
@@ -667,10 +668,10 @@ const translations = {
     liveMusicDesc: "Port Side Resort’ta canlı müzik eşliğinde keyifli bir akşam geçirin.",
     worldCupFinalTitle: "2026 Dünya Kupası Finali",
     worldCupFinalDesc: "Arjantin - İspanya: 2026 FIFA Dünya Kupası Finali’ni tiyatrodaki büyük ekranda canlı izleyin.",
-    dayOffKicker: "PAZAR GÜNÜ DUYURUSU",
+    dayOffKicker: "PERŞEMBE GÜNÜ DUYURUSU",
     dayOffTitle: "Animasyon Ekibi İzin Günü",
     dayOffDescription: "Animasyon ekibimiz bugün haftalık iznini kullanmaktadır. Günlük animasyon aktivitelerimiz yarın aynı enerjiyle devam edecektir.",
-    dayOffNote: "Anlayışınız için teşekkür eder, huzurlu ve güzel bir pazar günü dileriz.",
+    dayOffNote: "Anlayışınız için teşekkür eder, huzurlu ve güzel bir perşembe günü dileriz.",
     tropicanaShowDesc: "Tropikal ritimler, renkli kostümler ve enerjik danslar sahnede buluşuyor.",
     darkSideDesc: "Müzik, atmosfer ve performansı birleştiren etkileyici bir sahne deneyimi.",
     michaelJacksonDesc: "Michael Jackson'ın müziğini ve ikonik danslarını kutlayan heyecan verici bir gösteri.",
@@ -776,7 +777,7 @@ const translations = {
     indoorPool: "Крытый бассейн",
     fitnessRoom: "Фитнес-зал",
     lobby: "Лобби",
-    exceptSunday: "Ежедневно, кроме воскресенья",
+    exceptDayOff: "Ежедневно, кроме четверга",
     radioDesc: "Начните день с утреннего радио Port Side. Наслаждайтесь отличной музыкой, знакомьтесь с нашей командой анимации и первыми узнавайте о мероприятиях, играх и сюрпризах дня.",
     morningGymDesc: "Начните утро с бодрящей тренировки под руководством нашей команды анимации. Она активизирует мышцы и суставы, улучшает гибкость и осанку, поддерживает кровообращение, снимает скованность и помогает чувствовать себя энергичнее в течение дня.",
     bocciaDesc: "Присоединяйтесь к дружеской и спокойной игре в боччу на пляже.",
@@ -864,10 +865,10 @@ const translations = {
     liveMusicDesc: "Насладитесь вечером живой музыки в Port Side Resort.",
     worldCupFinalTitle: "Финал чемпионата мира 2026",
     worldCupFinalDesc: "Аргентина — Испания: смотрите финал чемпионата мира FIFA 2026 в прямом эфире на большом экране в театре.",
-    dayOffKicker: "ВОСКРЕСНОЕ ОБЪЯВЛЕНИЕ",
+    dayOffKicker: "ОБЪЯВЛЕНИЕ НА ЧЕТВЕРГ",
     dayOffTitle: "Выходной команды анимации",
     dayOffDescription: "Сегодня у нашей команды анимации еженедельный выходной. Ежедневные анимационные мероприятия продолжатся завтра с прежней энергией.",
-    dayOffNote: "Благодарим за понимание и желаем вам приятного и спокойного воскресенья.",
+    dayOffNote: "Благодарим за понимание и желаем вам приятного и спокойного четверга.",
     tropicanaShowDesc: "Тропические ритмы, яркие костюмы и энергичные танцы выходят на сцену.",
     darkSideDesc: "Яркое сценическое представление, объединяющее музыку, атмосферу и мастерство артистов.",
     michaelJacksonDesc: "Захватывающий трибьют музыке и легендарным движениям Майкла Джексона.",
@@ -1002,7 +1003,7 @@ function renderWellnessActivities() {
             <div class="wellness-image-shade"></div>
             <div class="wellness-card-badges">
               <span class="wellness-time">${item.time}</span>
-              <span class="wellness-frequency">${translate("exceptSunday")}</span>
+              <span class="wellness-frequency">${translate("exceptDayOff")}</span>
             </div>
             <div class="wellness-poster-copy">
               <div class="wellness-meta">
@@ -1062,7 +1063,7 @@ function renderActivities() {
         <div class="activity-card-body">
           <div class="activity-card-head">
             <span class="activity-time">${item.time}</span>
-            <span class="activity-frequency">${translate("exceptSunday")}</span>
+            <span class="activity-frequency">${translate("exceptDayOff")}</span>
           </div>
 
           <h3>${translate(item.titleKey)}</h3>
@@ -1124,13 +1125,13 @@ function getIstanbulDateKey() {
   return getIstanbulDate().toISOString().slice(0, 10);
 }
 
-function isIstanbulSunday() {
-  return getIstanbulDate().getUTCDay() === 0;
+function isIstanbulDayOff() {
+  return getIstanbulDate().getUTCDay() === DAY_OFF_UTC_WEEKDAY;
 }
 
-function renderSundayDayOffNotice() {
+function renderDayOffNotice() {
   const notice = document.getElementById("sundayDayOffNotice");
-  if (notice) notice.hidden = !isIstanbulSunday();
+  if (notice) notice.hidden = !isIstanbulDayOff();
 }
 
 function getProgrammeShow(weekIndex, dayIndex) {
@@ -1298,7 +1299,7 @@ function setLanguage(lang, { rememberPreference = false } = {}) {
   renderActivities();
   renderShow();
   renderShowSchedule();
-  renderSundayDayOffNotice();
+  renderDayOffNotice();
   refreshOpenShowModal();
   renderWeatherDate();
 
