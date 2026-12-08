@@ -103,6 +103,10 @@ test("the duplicate music summary is removed and special-day photos use an uncro
   assert.doesNotMatch(programmeCSS, /min-height: 185px|height: 170px/);
 });
 
+test("Christmas cards use the supplied festive Port Side logo without replacing Advent candle images", () => {
+  assert.match(source, /special\.candles === 3 \? "december-advent-third\.jpg" : special\.candles === 4 \? "december-advent-fourth\.jpg" : "christmas-port-side-logo\.jpg"/);
+});
+
 test("daily activity times, locations and posters retain the approved current-live content", async () => {
   const before = execFileSync("git", ["show", "HEAD:script.js"], { cwd: root, encoding: "utf8" });
   const extract = value => {

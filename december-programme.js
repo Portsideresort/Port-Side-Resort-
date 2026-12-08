@@ -177,7 +177,7 @@
   function renderSpecials() {
     const container = document.getElementById("decemberSpecials");
     if (container) container.innerHTML = Object.entries(SPECIAL_DATES).map(([date, special]) => {
-      const image = special.candles === 3 ? "december-advent-third.jpg" : special.candles === 4 ? "december-advent-fourth.jpg" : "christmas-background-v2.jpg";
+      const image = special.candles === 3 ? "december-advent-third.jpg" : special.candles === 4 ? "december-advent-fourth.jpg" : "christmas-port-side-logo.jpg";
       return `<article class="december-special-card" data-special-date="${date}"><img src="${image}" alt="" loading="lazy"/><div class="december-special-copy"><span class="december-special-date">${xml(shortDate(date))}</span>${special.candles ? `<span class="december-candles" aria-label="${special.candles}">${"<i aria-hidden=\"true\"></i>".repeat(special.candles)}</span>` : ""}<h3>${xml(text(special.titleKey))}</h3><p>${xml(text(special.descriptionKey))}</p></div></article>`;
     }).join("");
   }

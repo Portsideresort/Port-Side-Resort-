@@ -1,16 +1,17 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v76-full-mobile-images`;
+const CACHE_NAME = `${CACHE_PREFIX}v77-christmas-logo-cards`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
   "./script.js?v=64",
-  "./december-programme.js?v=2",
+  "./december-programme.js?v=3",
   "./december-programme.css?v=2",
   "./december-frau-holle.jpg",
   "./december-dance-acrobatics.jpg",
   "./december-advent-third.jpg",
   "./december-advent-fourth.jpg",
+  "./christmas-port-side-logo.jpg",
   "./december-programme-de.png",
   "./december-programme-en.png",
   "./december-programme-tr.png",
