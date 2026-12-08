@@ -1,10 +1,20 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v74-thursday-dayoff`;
+const CACHE_NAME = `${CACHE_PREFIX}v75-december-programme`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
-  "./script.js?v=63",
+  "./script.js?v=64",
+  "./december-programme.js?v=1",
+  "./december-programme.css?v=1",
+  "./december-frau-holle.jpg",
+  "./december-dance-acrobatics.jpg",
+  "./december-advent-third.jpg",
+  "./december-advent-fourth.jpg",
+  "./december-programme-de.png",
+  "./december-programme-en.png",
+  "./december-programme-tr.png",
+  "./december-programme-ru.png",
   "./christmas.css?v=4",
   "./activity-festive-photo.webp",
   "./christmas-background-v2.jpg",

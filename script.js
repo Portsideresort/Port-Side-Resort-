@@ -1191,6 +1191,7 @@ function setPoster(element, posterPath) {
 }
 
 function renderShow() {
+  if (window.PortsideDecember) return window.PortsideDecember.renderTonight();
   const position = getCurrentShowPosition();
   const tonightShow = getProgrammeShow(position.week, position.day);
   const heroTitle = document.getElementById("tonightShowTitle");
@@ -1205,6 +1206,7 @@ function renderShow() {
 }
 
 function renderShowSchedule() {
+  if (window.PortsideDecember) return window.PortsideDecember.renderSchedule(activeProgrammeWeek);
   const grid = document.getElementById("showProgrammeGrid");
   if (!grid) return;
 
@@ -1245,6 +1247,7 @@ function renderShowSchedule() {
 }
 
 function openShowModal(weekIndex, showIndex) {
+  if (window.PortsideDecember) return window.PortsideDecember.openModal(weekIndex, showIndex);
   const modal = document.getElementById("showModal");
   const show = getProgrammeShow(weekIndex, showIndex);
   if (!modal || !show) return;

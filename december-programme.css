@@ -1,0 +1,343 @@
+/* December programme draft. Scoped additions; existing games and daily cards stay intact. */
+.december-preview-note {
+  position: relative;
+  z-index: 4;
+  margin: 0;
+  padding: 10px 18px;
+  border-bottom: 1px solid #b7a27b;
+  color: #f8ecd6;
+  background: #542f38;
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.45;
+}
+.december-preview-note strong { font-weight: 750; letter-spacing: .06em; }
+.holiday-theme #december-holle {
+  padding-block: clamp(28px, 4.5vw, 58px);
+  background: #ceddd2;
+  border-block: 1px solid #b7cbbc;
+}
+.december-holle-card {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr);
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid #b69d69;
+  border-radius: 28px;
+  color: #e7eee5;
+  background: radial-gradient(ellipse at 95% 10%, #355d48, transparent 65%), #193d30;
+  box-shadow: 0 18px 48px #183b2a24;
+}
+.december-holle-art { position: relative; min-width: 0; min-height: 280px; margin: 0; background: #19382c; }
+.december-holle-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.december-holle-copy { align-self: center; padding: clamp(24px, 4vw, 46px); min-width: 0; }
+.december-holle-copy .section-kicker,
+.december-holle-copy > :is(small, .december-holle-dates) {
+  display: block;
+  color: #e0c992;
+  font-size: .875rem;
+  line-height: 1.4;
+}
+.holiday-theme .december-holle-copy .section-kicker,
+.holiday-theme .december-music-strip .section-kicker { color: #e5cb91; }
+.holiday-theme .december-holle-copy h2 {
+  margin: 7px 0 15px;
+  color: #fff1d8;
+  font: 500 clamp(2rem, 4vw, 3.2rem)/1.06 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+}
+.december-holle-copy > p:not(.section-kicker) {
+  max-width: 47ch;
+  margin: 0 0 18px;
+  color: #d8e6da;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.december-holle-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 19px 0 12px; }
+.december-holle-meta > span {
+  padding: 7px 12px;
+  border: 1px solid #8ca58e;
+  border-radius: 999px;
+  color: #f1edda;
+  background: #ffffff08;
+  font-size: .875rem;
+  font-weight: 650;
+}
+.december-holle-meta > span:first-child {
+  padding: 7px 16px;
+  border-color: #dfc389;
+  color: #234332;
+  background: #e9cf97;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+/* A date-based programme: no horizontal carousel or clipped weekday cards. */
+.holiday-theme #shows { padding-block: clamp(36px, 5vw, 66px); }
+.holiday-theme #shows .section-heading { align-items: end; gap: 24px; }
+.holiday-theme #shows .section-intro { max-width: 44ch; font-size: 1rem; line-height: 1.6; }
+.december-music-strip {
+  display: grid;
+  grid-template-columns: minmax(140px, .7fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 14px 22px;
+  margin: 0 0 24px;
+  padding: 19px 22px;
+  border: 1px solid #bd9e6d;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #2f5140, #1b392e);
+  box-shadow: inset 0 1px #ffffff12;
+}
+.december-music-strip :is(h3, strong, p) { margin: 0; color: #f6e5be; }
+.december-music-strip h3 { font: 500 1.45rem/1.1 Georgia, "Times New Roman", serif; }
+.december-music-strip p { font-size: .875rem; line-height: 1.45; color: #d9e7d8; }
+#decemberMusicDates { display: flex; flex-wrap: wrap; gap: 7px; }
+.december-music-date {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 35px;
+  padding: 5px 10px;
+  border: 1px solid #a9b9957a;
+  border-radius: 8px;
+  color: #f8ecd0;
+  background: #ffffff09;
+  font-size: .875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.holiday-theme #shows .programme-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 670px);
+  margin-block: 0 23px;
+  padding: 5px;
+}
+.holiday-theme #shows .programme-tab {
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 13px;
+  font-size: .875rem;
+  line-height: 1.4;
+  letter-spacing: 0;
+  white-space: normal;
+}
+.holiday-theme #shows .show-programme-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  overflow: visible;
+  margin: 0;
+  padding: 3px 0 5px;
+  scroll-snap-type: none;
+}
+.holiday-theme #shows .show-programme-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-radius: 17px;
+  color: #234c36;
+  background: #eaf0e6;
+  text-align: start;
+}
+.holiday-theme #shows .show-programme-card:hover { transform: translateY(-3px); }
+.holiday-theme #shows .programme-poster { flex: none; aspect-ratio: 16 / 10; }
+.holiday-theme #shows .programme-card-body { flex: 1; min-height: 215px; padding: 13px 11px 15px; }
+.holiday-theme #shows .programme-day-row { display: flex; flex-wrap: wrap; margin-bottom: 3px; gap: 5px; }
+.holiday-theme #shows .programme-day { font-size: .875rem; line-height: 1.25; letter-spacing: .015em; }
+.holiday-theme #shows .programme-tonight { padding: 4px 7px; font-size: .75rem; }
+.december-date { display: block; margin: 3px 0 10px; color: #6a343f; font-size: .875rem; font-weight: 800; }
+.holiday-theme #shows .programme-card-body > strong {
+  min-height: 2.8em;
+  margin-bottom: 6px;
+  color: #254a36;
+  font-size: 1rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.holiday-theme #shows .programme-time { margin-top: auto; padding-top: 9px; color: #335e43; font-size: 1.05rem; }
+.holiday-theme #shows .programme-location { margin-top: 3px; color: #486952; font-size: .875rem; line-height: 1.35; }
+.december-card-holle {
+  display: block;
+  margin-top: 11px;
+  padding-top: 8px;
+  border-top: 1px solid #b9c9b9;
+  color: #48614c;
+  font-size: .875rem;
+  line-height: 1.35;
+}
+.december-card-special {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 8px;
+  padding: 5px 7px;
+  border: 1px solid #c5a36b;
+  border-radius: 7px;
+  color: #63412d;
+  background: #ebd8ae;
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.holiday-theme #shows :is(.december-kind-music, .december-card-live) { border-color: #a99863; background: #f0ead9; }
+.holiday-theme #shows :is(.december-kind-music, .december-card-live) .programme-card-body > strong { color: #70402e; }
+.holiday-theme #shows :is(.december-kind-performance, .december-card-dance) { border-color: #ac8f94; background: #e9e2e0; }
+.holiday-theme #shows :is(.december-kind-performance, .december-card-dance) .programme-card-body > strong { color: #653947; }
+.holiday-theme #shows .show-programme-card.is-tonight {
+  border-color: #547e5a;
+  box-shadow: 0 0 0 2px #547e5a28, 0 12px 27px #234c3424;
+}
+
+/* Festive dates use photographs and short labels, without inventing event times. */
+.holiday-theme #december-celebrations {
+  padding-block: clamp(36px, 5vw, 66px);
+  border-block: 1px solid #bdcdbc;
+  background: #e2e8db;
+}
+.holiday-theme #december-celebrations .section-intro { max-width: 48ch; font-size: 1rem; line-height: 1.6; }
+#decemberSpecials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.december-special-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #acbca7;
+  border-radius: 21px;
+  color: #38523b;
+  background: #f0f2e9;
+  box-shadow: 0 11px 27px #244d3312;
+}
+.december-special-card > img,
+.december-special-card > figure {
+  display: block;
+  width: 100%;
+  height: 180px;
+  margin: 0;
+  object-fit: cover;
+  object-position: center 45%;
+  background: #173c2c;
+}
+.december-special-card > figure img { width: 100%; height: 100%; object-fit: cover; }
+.december-special-copy { padding: 20px 22px 23px; }
+.december-special-date {
+  display: block;
+  color: #79502f;
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.45;
+  letter-spacing: .045em;
+}
+.holiday-theme .december-special-copy h3 {
+  margin: 7px 0 10px;
+  color: #4b353b;
+  font: 500 1.6rem/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.01em;
+}
+.december-special-copy p { margin: 0; color: #54694f; font-size: 1rem; line-height: 1.55; }
+
+/* A single shareable overview image plus an accessible, readable table. */
+.holiday-theme #december-overview {
+  padding-block: clamp(36px, 5vw, 66px);
+  background: #213f32;
+}
+.december-overview-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px 28px;
+  margin-bottom: 26px;
+}
+.holiday-theme .december-overview-head :is(h2, h3) {
+  margin: 6px 0 10px;
+  color: #f5ead6;
+  font: 500 clamp(1.9rem, 4vw, 2.7rem)/1.1 Georgia, "Times New Roman", serif;
+}
+.december-overview-head .section-kicker { color: #d8bd8a; }
+.december-overview-head p:not(.section-kicker) { max-width: 52ch; margin: 0; color: #cbdccc; font-size: 1rem; line-height: 1.55; }
+.december-download {
+  display: inline-flex;
+  flex: none;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  min-height: 45px;
+  padding: 10px 17px;
+  border: 1px solid #dac28f;
+  border-radius: 11px;
+  color: #2a4734;
+  background: #e6d5ae;
+  text-decoration: none;
+  font-size: .875rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.december-download:hover { color: #1c3627; background: #f2dfb7; }
+.december-download:focus-visible { outline-color: #f6e2ad !important; }
+.december-poster-frame {
+  display: block;
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: clamp(5px, 1vw, 12px);
+  overflow: hidden;
+  border: 1px solid #b4a575;
+  border-radius: 18px;
+  background: #143024;
+  box-shadow: 0 18px 55px #081d135c;
+}
+.december-poster-frame img { display: block; width: 100%; height: auto; border-radius: 9px; }
+.december-poster-frame > a { display: block; }
+.december-table-details { margin-top: 22px; border: 1px solid #789580; border-radius: 13px; overflow: hidden; color: #e1eadf; background: #264a38; }
+.december-table-details > summary {
+  padding: 15px 18px;
+  color: #e6dbbf;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.december-table-details > summary:focus-visible { outline-offset: -5px; }
+#decemberFullTable { max-width: 100%; overflow-x: auto; }
+.december-overview-table { width: 100%; border-collapse: collapse; color: #e6ede0; font-size: .875rem; line-height: 1.4; }
+.december-overview-table :is(th, td) { padding: 11px 14px; border-block-start: 1px solid #b4c3a733; vertical-align: top; text-align: start; }
+.december-overview-table thead th { color: #f2e1b9; background: #193d2d; font-weight: 750; }
+.december-overview-table tbody th { color: #ede0bf; font-weight: 750; }
+.december-overview-table .is-live-music { background: #80613a25; }
+.december-overview-table .is-special-date :is(th, td):last-child { color: #f3d498; font-weight: 650; }
+.december-overview-table small { display: block; margin-top: 3px; color: #bccfbc; font-size: .875rem; }
+
+@media (max-width: 1120px) {
+  .holiday-theme #shows .show-programme-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .holiday-theme #shows .programme-card-body { min-height: 198px; padding: 15px; }
+  #decemberSpecials { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .december-holle-card { grid-template-columns: 1fr; }
+  .december-holle-art { min-height: 0; aspect-ratio: 16 / 9; }
+  .december-holle-copy { padding: 26px; }
+  .december-music-strip { grid-template-columns: 1fr; gap: 13px; padding: 19px; }
+  .holiday-theme #shows .section-heading { align-items: start; }
+  .december-overview-head { align-items: start; flex-direction: column; }
+  .december-special-card > img, .december-special-card > figure { height: 170px; }
+}
+@media (max-width: 620px) {
+  .december-preview-note { font-size: .875rem; padding-inline: 14px; }
+  .december-holle-card { border-radius: 22px; }
+  .december-holle-copy { padding: 24px 21px; }
+  .holiday-theme #shows .show-programme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+  .holiday-theme #shows .programme-card-body { min-height: 230px; padding: 13px 11px; }
+  .holiday-theme #shows .programme-poster { aspect-ratio: 16 / 10; }
+  .holiday-theme #shows .programme-card-body > strong { font-size: 1rem; }
+  .holiday-theme #shows .programme-tab { padding-inline: 7px; font-size: .875rem; }
+  .december-special-copy { padding: 17px; }
+  .holiday-theme .december-special-copy h3 { font-size: 1.4rem; }
+  .december-special-copy p { font-size: 1rem; }
+  #decemberSpecials { grid-template-columns: 1fr; gap: 15px; }
+  .december-special-card { display: grid; grid-template-columns: minmax(95px, .7fr) minmax(0, 1.5fr); align-items: stretch; border-radius: 17px; }
+  .december-special-card > img, .december-special-card > figure { width: 100%; height: 100%; min-height: 185px; object-position: center; }
+  .december-special-date { font-size: .875rem; letter-spacing: 0; }
+  .december-overview-table :is(th, td) { padding: 10px; }
+  .december-overview-table thead th:first-child { width: 78px; }
+  .december-overview-table { min-width: 610px; }
+  .december-poster-frame { border-radius: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .holiday-theme #shows .show-programme-card { transition: none; }
+  .holiday-theme #shows .show-programme-card:hover { transform: none; }
+}

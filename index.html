@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="style.css?v=59" />
   <link rel="stylesheet" href="gallery.css?v=2" />
   <link rel="stylesheet" href="christmas.css?v=4" />
+  <link rel="stylesheet" href="december-programme.css?v=1" />
 </head>
 <body class="holiday-theme">
   <div class="page-glow glow-one"></div>
@@ -196,24 +197,87 @@
   </header>
 
   <main>
+    <section id="december-holle" class="december-holle-section">
+      <div class="shell">
+        <article class="december-holle-card">
+          <div class="december-holle-art">
+            <img src="december-frau-holle.jpg" alt="Frau Holle mit einem Märchenbuch im winterlichen Kerzenlicht" />
+          </div>
+          <div class="december-holle-copy">
+            <p class="section-kicker" data-december-i18n="holleKicker">UNSER ADVENTSMOMENT</p>
+            <h2 data-december-i18n="holleTitle">Adventskalender mit Frau Holle</h2>
+            <p data-december-i18n="holleIntro">Jeden Abend eine neue kurze Geschichte und eine kleine Überraschung – gemeinsam mit Frau Holle.</p>
+            <div class="december-holle-meta">
+              <span>20:45</span>
+              <span data-i18n="lobby">Lobby</span>
+              <span data-december-i18n="holleDaily">Jeden Abend</span>
+            </div>
+            <small data-december-i18n="holleDates">1.–24. Dezember</small>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="shows" class="section dark-section">
       <div class="shell">
         <div class="section-heading split-heading">
           <div>
-            <p class="section-kicker gold" data-i18n="showProgrammeKicker">TWO-WEEK PROGRAMME</p>
-            <h2 data-i18n="showsTitle">14-Day Show Programme</h2>
+            <p class="section-kicker gold" data-december-i18n="programmeKicker">DEZEMBER IM PORT SIDE</p>
+            <h2 data-december-i18n="programmeTitle">Ihr Abendprogramm</h2>
           </div>
-          <p class="section-intro muted" data-i18n="showsIntro">
-            Choose a week and tap a show to see its poster and details.
-          </p>
+          <p class="section-intro muted" data-december-i18n="programmeIntro">Zwei Wochen auf einen Blick – mit Live-Musik, Showmomenten und unserer Adventsgeschichte.</p>
+        </div>
+
+        <div class="december-music-strip">
+          <div>
+            <p class="section-kicker" data-december-i18n="musicKicker">LIVE · 21:15 · LOBBY</p>
+            <h3 data-december-i18n="musicTitle">Unsere Live-Musik-Abende</h3>
+          </div>
+          <div id="decemberMusicDates" class="december-music-dates" aria-label="Live music dates"></div>
+          <p data-december-i18n="musicIntro">An diesen Tagen steht Live-Musik auf dem Programm.</p>
         </div>
 
         <div class="programme-tabs" role="tablist" aria-label="Show programme weeks">
-          <button class="programme-tab active" id="week1Tab" type="button" role="tab" data-week="0" aria-selected="true" data-i18n="weekOne">WEEK 1</button>
-          <button class="programme-tab" id="week2Tab" type="button" role="tab" data-week="1" aria-selected="false" data-i18n="weekTwo">WEEK 2</button>
+          <button class="programme-tab active" id="week1Tab" type="button" role="tab" data-week="0" aria-selected="true">7.–20. Dezember</button>
+          <button class="programme-tab" id="week2Tab" type="button" role="tab" data-week="1" aria-selected="false">21. Dezember – 3. Januar</button>
         </div>
 
         <div class="show-programme-grid" id="showProgrammeGrid" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="december-celebrations" class="section december-celebrations-section">
+      <div class="shell">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-kicker" data-december-i18n="specialsKicker">LICHTER · MÄRCHEN · FESTLICHE MOMENTE</p>
+            <h2 data-december-i18n="specialsTitle">Besondere Dezembertage</h2>
+          </div>
+          <p class="section-intro" data-december-i18n="specialsIntro">Adventslichter und Weihnachtstage – die besonderen Termine im Überblick.</p>
+        </div>
+        <div id="decemberSpecials" class="december-special-grid"></div>
+      </div>
+    </section>
+
+    <section id="december-overview" class="section december-overview-section">
+      <div class="shell">
+        <div class="december-overview-head">
+          <div>
+            <p class="section-kicker" data-december-i18n="overviewKicker">8.–31. DEZEMBER 2026</p>
+            <h2 data-december-i18n="overviewTitle">Der ganze Dezember auf einem Plakat</h2>
+            <p data-december-i18n="overviewIntro">Alle Abende, Märchen und Festtage in einer zusammenhängenden Übersicht.</p>
+          </div>
+          <a id="decemberPosterDownload" class="december-download" download="Port-Side-Dezember-2026.svg" data-december-i18n="downloadPoster">Programm als Bild speichern</a>
+        </div>
+        <div class="december-poster-frame">
+          <a id="decemberPosterOpen" target="_blank" rel="noopener" aria-label="Programmtafel vergrößern">
+            <img id="decemberPosterImage" alt="Port Side Resort – Dezemberprogramm als Gesamtübersicht" />
+          </a>
+        </div>
+        <details class="december-table-details">
+          <summary data-december-i18n="tableToggle">Programm als Texttabelle anzeigen</summary>
+          <div id="decemberFullTable"></div>
+        </details>
       </div>
     </section>
 
@@ -231,25 +295,6 @@
 
         <div class="wellness-feature" id="wellnessFeature"></div>
         <div class="activity-grid" id="activityGrid"></div>
-      </div>
-    </section>
-
-    <section id="mini-disco" class="mini-disco-section">
-      <div class="shell">
-        <article class="mini-disco-strip">
-          <div class="mini-disco-image">
-            <img src="event-mini-disco.jpg" alt="Mini Disco" />
-          </div>
-          <div class="mini-disco-content">
-            <div class="mini-disco-meta">
-              <span class="special-event-time">20:30</span>
-              <span data-i18n="exceptDayOff">Every day except Thursday</span>
-            </div>
-            <h2 data-i18n="miniDiscoTitle">Mini Disco</h2>
-            <p class="special-event-location" data-i18n="lobby">Lobby</p>
-            <p data-i18n="miniDiscoDesc">A colourful dance party with music and fun for our little guests.</p>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -536,7 +581,8 @@
     </div>
   </footer>
 
-  <script src="script.js?v=63"></script>
+  <script src="script.js?v=64"></script>
+  <script src="december-programme.js?v=1"></script>
   <script src="gallery-config.js?v=1"></script>
   <script src="gallery-frames.js?v=1"></script>
   <script src="gallery.js?v=2"></script>
@@ -544,11 +590,20 @@
   <script src="sudoku-i18n.js?v=3"></script>
   <script src="sudoku.js?v=6"></script>
   <script src="music/main-player.js?v=52"></script>
-  <!-- Cloudflare Web Analytics -->
-  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"b261336548f84659b75d9956d52f6413"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-  <!-- GoatCounter Analytics -->
-  <script data-goatcounter="https://portsideresort.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  <!-- End GoatCounter Analytics -->
+  <script>
+    // Keep local verification visits out of the live analytics.
+    if (location.protocol === "https:" && !["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
+      const cloudflare = document.createElement("script");
+      cloudflare.type = "module";
+      cloudflare.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      cloudflare.dataset.cfBeacon = '{"token":"b261336548f84659b75d9956d52f6413"}';
+      document.body.append(cloudflare);
+      const goatcounter = document.createElement("script");
+      goatcounter.async = true;
+      goatcounter.src = "https://gc.zgo.at/count.js";
+      goatcounter.dataset.goatcounter = "https://portsideresort.goatcounter.com/count";
+      document.body.append(goatcounter);
+    }
+  </script>
 </body>
 </html>
