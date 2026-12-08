@@ -8,6 +8,7 @@ const root = new URL("../", import.meta.url);
 const source = await readFile(new URL("december-programme.js", root), "utf8");
 const script = await readFile(new URL("script.js", root), "utf8");
 const html = await readFile(new URL("index.html", root), "utf8");
+const programmeCSS = await readFile(new URL("december-programme.css", root), "utf8");
 const context = vm.createContext({
   window: {},
   document: { getElementById() { return null; } }
@@ -92,6 +93,14 @@ test("the printable overview is a localized SVG in all four site languages", () 
 test("Mini Disco and interactive Advent doors are not part of this programme preview", () => {
   assert.doesNotMatch(html, /id="mini-disco"|data-i18n="miniDiscoTitle"|event-mini-disco\.jpg/);
   assert.doesNotMatch(html, /id="adventGrid"|id="adventDemo"|src="advent(?:-story)?\.js/);
+});
+
+test("the duplicate music summary is removed and special-day photos use an uncropped layout", () => {
+  assert.doesNotMatch(html, /class="december-music-strip"|id="decemberMusicDates"/);
+  assert.doesNotMatch(source, /getElementById\("decemberMusicDates"\)/);
+  assert.match(programmeCSS, /\.december-special-card > img,[\s\S]*?height: auto;[\s\S]*?object-fit: contain;/);
+  assert.match(programmeCSS, /@media \(max-width: 620px\)[\s\S]*?\.december-special-card \{[^}]*grid-template-columns: minmax\(0, 1fr\)/);
+  assert.doesNotMatch(programmeCSS, /min-height: 185px|height: 170px/);
 });
 
 test("daily activity times, locations and posters retain the approved current-live content", async () => {

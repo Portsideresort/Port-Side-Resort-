@@ -1,12 +1,12 @@
 const CACHE_PREFIX = "port-side-programme-";
-const CACHE_NAME = `${CACHE_PREFIX}v75-december-programme`;
+const CACHE_NAME = `${CACHE_PREFIX}v76-full-mobile-images`;
 const FILES = [
   "./",
   "./index.html",
   "./style.css?v=59",
   "./script.js?v=64",
-  "./december-programme.js?v=1",
-  "./december-programme.css?v=1",
+  "./december-programme.js?v=2",
+  "./december-programme.css?v=2",
   "./december-frau-holle.jpg",
   "./december-dance-acrobatics.jpg",
   "./december-advent-third.jpg",
